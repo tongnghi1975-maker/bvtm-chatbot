@@ -1,0 +1,1085 @@
+{
+  "metadata": {
+    "hospital_name": "Bệnh viện Tim mạch An Giang",
+    "version": "1.0",
+    "last_updated": "2026-06-25",
+    "source_documents": [
+      "Hướng dẫn khám bệnh",
+      "Giải đáp BHYT",
+      "Hướng dẫn Sổ sức khỏe điện tử"
+    ],
+    "notes": "Giá khám bệnh theo Quyết định 166/QĐ-BVTM hiệu lực từ 01/6/2026. Mức hưởng BHYT trái tuyến 50% áp dụng từ 01/7/2026 theo Nghị định 188/2025/NĐ-CP. Cần rà soát định kỳ khi có văn bản pháp luật mới."
+  },
+  "modules": [
+    {
+      "module_id": "kham_benh",
+      "module_name": "Hướng dẫn khám bệnh",
+      "categories": [
+        {
+          "category": "Thông tin chung",
+          "faqs": [
+            {
+              "id": "kham_benh_001",
+              "question": "Bệnh viện làm việc giờ nào?",
+              "answer": "Bệnh viện khám bệnh ngoại trú từ thứ 2 đến thứ 6, từ 7h00 đến 17h00. Riêng thứ 7 chỉ làm việc buổi sáng. Vào ngày Lễ, Tết, bệnh viện không khám ngoại trú nhưng vẫn trực cấp cứu 24/24 giờ.",
+              "keywords": [
+                "bệnh viện",
+                "khám bệnh",
+                "cấp cứu",
+                "ngoại trú",
+                "bệnh",
+                "viện",
+                "việc",
+                "giờ"
+              ],
+              "alt_questions": [
+                "Có ai biết bệnh viện làm việc giờ nào không?",
+                "Cho tôi hỏi bệnh viện làm việc giờ nào không ạ?",
+                "Bệnh viện làm việc giờ nào vậy?",
+                "Mình muốn biết bệnh viện làm việc giờ nào."
+              ]
+            },
+            {
+              "id": "kham_benh_002",
+              "question": "Bệnh viện có bao nhiêu phòng khám?",
+              "answer": "Bệnh viện có 5 phòng khám ngoại trú (Phòng khám 1A, 2A, 3A, 4A, 5A), tất cả đều khám chuyên khoa Tim mạch. Bạn sẽ được hướng dẫn đến phòng khám phù hợp khi đến bệnh viện.",
+              "keywords": [
+                "bệnh viện",
+                "phòng khám",
+                "ngoại trú",
+                "bệnh",
+                "viện",
+                "phòng",
+                "khám",
+                "ngoại"
+              ],
+              "alt_questions": [
+                "Cho mình hỏi bệnh viện có bao nhiêu phòng khám ạ?",
+                "Cho em hỏi bệnh viện có bao nhiêu phòng khám vậy ạ?",
+                "Bệnh viện có bao nhiêu phòng khám vậy?",
+                "Cho tôi hỏi bệnh viện có bao nhiêu phòng khám không ạ?"
+              ]
+            },
+            {
+              "id": "kham_benh_003",
+              "question": "Bệnh viện có những khoa/chuyên khoa nào?",
+              "answer": "Bệnh viện có 9 khoa chính: (1) Khoa Khám bệnh, (2) Khoa Lão – Nội tiết, (3) Khoa Cấp cứu & Đơn vị Đột quỵ, (4) Khoa Hồi sức tích cực & Chống độc, (5) Khoa Tim mạch Can thiệp, (6) Khoa Tim mạch Lão học, (7) Khoa Phẫu thuật – Gây mê Hồi sức, (8) Khoa Xét nghiệm, (9) Khoa Chẩn đoán hình ảnh.",
+              "keywords": [
+                "bệnh viện",
+                "khám bệnh",
+                "cấp cứu",
+                "xét nghiệm",
+                "chẩn đoán hình ảnh",
+                "khoa khám bệnh",
+                "bệnh",
+                "viện"
+              ],
+              "alt_questions": [
+                "Có ai biết bệnh viện có những khoa/chuyên khoa nào không?",
+                "Bệnh viện có những khoa/chuyên khoa nào vậy?",
+                "Xin chào, bệnh viện có những khoa/chuyên khoa nào ạ?",
+                "Em muốn hỏi bệnh viện có những khoa/chuyên khoa nào."
+              ]
+            },
+            {
+              "id": "kham_benh_004",
+              "question": "Khoa Khám bệnh khám những gì?",
+              "answer": "Khoa Khám bệnh thực hiện: khám ngoại trú, khám BHYT/dịch vụ, khám sức khỏe, khám và chỉ định cận lâm sàng, chuyển người bệnh đến chuyên khoa phù hợp.",
+              "keywords": [
+                "khám bệnh",
+                "khoa khám bệnh",
+                "ngoại trú",
+                "khoa",
+                "khám",
+                "bệnh",
+                "thực",
+                "hiện"
+              ],
+              "alt_questions": [
+                "Cho tôi hỏi khoa Khám bệnh khám những gì không ạ?",
+                "Bệnh viện cho hỏi khoa Khám bệnh khám những gì?",
+                "Không biết khoa Khám bệnh khám những gì nhỉ?",
+                "Cho mình hỏi khoa Khám bệnh khám những gì ạ?"
+              ]
+            },
+            {
+              "id": "kham_benh_005",
+              "question": "Khoa Lão – Nội tiết khám những bệnh gì?",
+              "answer": "Khoa Lão – Nội tiết khám và điều trị: đái tháo đường, rối loạn mỡ máu, bệnh tuyến giáp, loãng xương, bệnh nội tiết ở người cao tuổi, tăng huyết áp kết hợp bệnh nội tiết.",
+              "keywords": [
+                "khoa",
+                "lão",
+                "nội",
+                "tiết",
+                "khám",
+                "bệnh",
+                "điều",
+                "trị"
+              ],
+              "alt_questions": [
+                "Cho mình hỏi khoa Lão – Nội tiết khám những bệnh gì ạ?",
+                "Em muốn hỏi khoa Lão – Nội tiết khám những bệnh gì.",
+                "Bệnh viện cho hỏi khoa Lão – Nội tiết khám những bệnh gì?",
+                "Khoa Lão – Nội tiết khám những bệnh gì vậy?"
+              ]
+            },
+            {
+              "id": "kham_benh_006",
+              "question": "Khoa Tim mạch Can thiệp thực hiện kỹ thuật gì?",
+              "answer": "Khoa Tim mạch Can thiệp thực hiện: chụp mạch vành, đặt stent, nong mạch vành, can thiệp mạch ngoại biên, can thiệp tim mạch bằng hệ thống DSA và các kỹ thuật chuyên sâu khác.",
+              "keywords": [
+                "khoa",
+                "tim",
+                "mạch",
+                "can",
+                "thiệp",
+                "thực",
+                "hiện",
+                "thuật"
+              ],
+              "alt_questions": [
+                "Có ai biết khoa Tim mạch Can thiệp thực hiện kỹ thuật gì không?",
+                "Khoa Tim mạch Can thiệp thực hiện kỹ thuật gì vậy?",
+                "Em muốn hỏi khoa Tim mạch Can thiệp thực hiện kỹ thuật gì.",
+                "Không biết khoa Tim mạch Can thiệp thực hiện kỹ thuật gì nhỉ?"
+              ]
+            },
+            {
+              "id": "kham_benh_007",
+              "question": "Khoa Tim mạch Lão học khám những bệnh gì?",
+              "answer": "Khoa Tim mạch Lão học khám và điều trị: tăng huyết áp, suy tim, bệnh mạch vành, rối loạn nhịp tim, bệnh van tim, theo dõi và quản lý bệnh tim mạch mạn tính ở người cao tuổi.",
+              "keywords": [
+                "khoa",
+                "tim",
+                "mạch",
+                "lão",
+                "học",
+                "khám",
+                "bệnh",
+                "điều"
+              ],
+              "alt_questions": [
+                "Cho mình hỏi khoa Tim mạch Lão học khám những bệnh gì ạ?",
+                "Ad cho em hỏi khoa Tim mạch Lão học khám những bệnh gì với?",
+                "Bệnh viện cho hỏi khoa Tim mạch Lão học khám những bệnh gì?",
+                "Mình muốn biết khoa Tim mạch Lão học khám những bệnh gì."
+              ]
+            },
+            {
+              "id": "kham_benh_008",
+              "question": "Khoa Xét nghiệm thực hiện những loại xét nghiệm nào?",
+              "answer": "Khoa Xét nghiệm thực hiện: xét nghiệm máu, sinh hóa, huyết học, đông máu, miễn dịch, vi sinh và các xét nghiệm phục vụ chẩn đoán, theo dõi điều trị.",
+              "keywords": [
+                "xét nghiệm",
+                "khoa",
+                "xét",
+                "nghiệm",
+                "thực",
+                "hiện",
+                "loại",
+                "máu"
+              ],
+              "alt_questions": [
+                "Khoa Xét nghiệm thực hiện những loại xét nghiệm nào ạ?",
+                "Nhờ tư vấn giúp khoa Xét nghiệm thực hiện những loại xét nghiệm nào.",
+                "Cho em hỏi khoa Xét nghiệm thực hiện những loại xét nghiệm nào vậy ạ?",
+                "Khoa Xét nghiệm thực hiện những loại xét nghiệm nào vậy?"
+              ]
+            },
+            {
+              "id": "kham_benh_009",
+              "question": "Khoa Chẩn đoán hình ảnh thực hiện kỹ thuật gì?",
+              "answer": "Khoa Chẩn đoán hình ảnh thực hiện: X-quang, siêu âm, CT Scanner, MRI (nếu có), điện tim, siêu âm tim và các thăm dò chức năng phục vụ khám chữa bệnh tim mạch.",
+              "keywords": [
+                "chẩn đoán hình ảnh",
+                "khoa",
+                "chẩn",
+                "đoán",
+                "hình",
+                "ảnh",
+                "thực",
+                "hiện"
+              ],
+              "alt_questions": [
+                "Không biết khoa Chẩn đoán hình ảnh thực hiện kỹ thuật gì nhỉ?",
+                "Dạ, khoa Chẩn đoán hình ảnh thực hiện kỹ thuật gì ạ?",
+                "Mình muốn biết khoa Chẩn đoán hình ảnh thực hiện kỹ thuật gì.",
+                "Cho em hỏi khoa Chẩn đoán hình ảnh thực hiện kỹ thuật gì vậy ạ?"
+              ]
+            },
+            {
+              "id": "kham_benh_010",
+              "question": "Sơ đồ khu khám bệnh ra sao, tôi nên đi đường nào?",
+              "answer": "Khu Khám bệnh & Cận lâm sàng nằm mặt đường Nguyễn Du, gồm: khu đăng ký khám bệnh, các phòng khám 1A–4A, phòng khám ưu tiên, phòng siêu âm 6A–9A, phòng X-quang 10A, phòng chụp CT 11A và C.T 128, phòng đo điện tim, quầy thu phí, nhà thuốc cấp ngoại trú/nội trú, khu chờ khám và khu chờ nhận thuốc. Khoa Cấp cứu nằm sát cổng riêng để xe cấp cứu ra vào thuận tiện.",
+              "keywords": [
+                "khám bệnh",
+                "đăng ký khám",
+                "cấp cứu",
+                "phòng khám",
+                "nội trú",
+                "ngoại trú",
+                "khu",
+                "khám"
+              ],
+              "alt_questions": [
+                "Sơ đồ khu đi khám ra sao, tôi nên đi đường nào ạ?",
+                "Cho tôi hỏi sơ đồ khu đi khám ra sao, tôi nên đi đường nào không ạ?",
+                "Không biết sơ đồ khu đi khám ra sao, tôi nên đi đường nào nhỉ?",
+                "Dạ, sơ đồ khu đi khám ra sao, tôi nên đi đường nào ạ?"
+              ]
+            }
+          ]
+        },
+        {
+          "category": "Đăng ký khám",
+          "faqs": [
+            {
+              "id": "kham_benh_011",
+              "question": "Tôi muốn đăng ký khám thì làm thế nào?",
+              "answer": "Bạn có thể đăng ký khám online qua 2 cách: (1) Qua ứng dụng YouMed: đăng nhập app → chọn Bệnh viện Tim mạch An Giang → chọn chuyên khoa/bác sĩ → chọn ngày giờ khám → nhập hồ sơ → xác nhận đặt khám → nhận mã QR/phiếu khám. (2) Qua Website bệnh viện: truy cập website → chọn 'Đặt lịch khám' → thực hiện theo các bước tương tự qua hệ thống YouMed. Sau khi đặt lịch, bạn nên đến bệnh viện trước 15–30 phút để làm thủ tục tại quầy tiếp nhận YouMed.",
+              "keywords": [
+                "bệnh viện",
+                "đăng ký khám",
+                "đặt lịch khám",
+                "đăng",
+                "khám",
+                "online",
+                "qua",
+                "cách"
+              ],
+              "alt_questions": [
+                "Bệnh viện cho hỏi tôi muốn đặt khám thì làm thế nào?",
+                "Tôi muốn đặt khám thì làm thế nào ạ?",
+                "Tôi muốn đặt lịch khám thì làm thế nào vậy?",
+                "Em muốn hỏi tôi muốn đặt khám thì làm thế nào."
+              ]
+            },
+            {
+              "id": "kham_benh_012",
+              "question": "Tôi không đặt lịch trước, có thể đến khám trực tiếp không?",
+              "answer": "Được. Bạn đến bệnh viện, lấy số thứ tự tại quầy tiếp nhận (nếu có), chuẩn bị giấy tờ cần thiết rồi đăng ký khám tại quầy tiếp nhận.",
+              "keywords": [
+                "bệnh viện",
+                "đăng ký khám",
+                "đặt",
+                "lịch",
+                "trước",
+                "khám",
+                "trực",
+                "tiếp"
+              ],
+              "alt_questions": [
+                "Xin chào, tôi không đặt lịch trước, có thể đến khám trực tiếp không ạ?",
+                "Không biết tôi không đặt lịch trước, có thể đến khám trực tiếp không nhỉ?",
+                "Em muốn hỏi tôi không đặt lịch trước, có thể đến khám trực tiếp không.",
+                "Mình muốn biết tôi không đặt lịch trước, có thể đến khám trực tiếp không."
+              ]
+            },
+            {
+              "id": "kham_benh_013",
+              "question": "Khám bệnh BHYT cần những giấy tờ gì?",
+              "answer": "Bạn cần chuẩn bị: thẻ BHYT còn giá trị (hoặc thông tin BHYT tích hợp trên VNeID), CCCD gắn chip hoặc giấy tờ tùy thân có ảnh, giấy chuyển tuyến (nếu thuộc trường hợp cần chuyển tuyến), giấy hẹn tái khám (nếu có), và hồ sơ bệnh án/kết quả xét nghiệm/phim chụp cũ (nếu có). Nếu đã đặt lịch qua YouMed, bạn chỉ cần xuất trình mã QR/phiếu hẹn cùng giấy tờ BHYT và CCCD để làm thủ tục nhanh hơn.",
+              "keywords": [
+                "khám bệnh",
+                "thẻ bhyt",
+                "chuyển tuyến",
+                "giấy chuyển tuyến",
+                "xét nghiệm",
+                "tích hợp",
+                "tái khám",
+                "khám"
+              ],
+              "alt_questions": [
+                "Bệnh viện cho hỏi khám bệnh BHYT cần những hồ sơ gì?",
+                "Khám bệnh bảo hiểm y tế cần những giấy tờ gì vậy?",
+                "Khám bệnh bảo hiểm y tế cần những giấy tờ gì?",
+                "Khám bệnh bảo hiểm y tế cần những giấy tờ gì ạ?"
+              ]
+            },
+            {
+              "id": "kham_benh_014",
+              "question": "Quy trình khám BHYT diễn ra như thế nào?",
+              "answer": "Quy trình gồm các bước: (1) Đến bệnh viện, lấy số thứ tự. (2) Đăng ký khám tại quầy tiếp nhận. (3) Nhân viên kiểm tra thông tin BHYT. (4) Đến phòng khám theo hướng dẫn. (5) Bác sĩ khám, có thể chỉ định xét nghiệm/X-quang/siêu âm. (6) Bác sĩ đọc kết quả, kết luận và kê đơn (hoặc chỉ định nhập viện). (7) Thanh toán phần đồng chi trả nếu có. (8) Nhận thuốc tại nhà thuốc BHYT.",
+              "keywords": [
+                "bệnh viện",
+                "đăng ký khám",
+                "xét nghiệm",
+                "phòng khám",
+                "đồng chi trả",
+                "thanh toán",
+                "nhập viện",
+                "quy"
+              ],
+              "alt_questions": [
+                "Cho tôi hỏi quy trình khám bảo hiểm y tế diễn ra như thế nào không ạ?",
+                "Nhờ tư vấn giúp quy trình khám bảo hiểm y tế diễn ra như thế nào.",
+                "Không biết quy trình khám bảo hiểm y tế diễn ra như thế nào nhỉ?",
+                "Ad cho em hỏi quy trình khám bảo hiểm y tế diễn ra như thế nào với?"
+              ]
+            }
+          ]
+        },
+        {
+          "category": "Cấp cứu",
+          "faqs": [
+            {
+              "id": "kham_benh_015",
+              "question": "Trường hợp cấp cứu thì đến đâu, có hoạt động 24/24 không?",
+              "answer": "Có. Khoa Cấp cứu hoạt động 24/24 giờ, kể cả ngày Lễ, Tết. Khi có dấu hiệu cấp cứu (ngưng thở, tím tái, suy hô hấp, mạch khó bắt...), bệnh nhân được tiếp nhận và chuyển thẳng vào khoa Cấp cứu để xử trí ngay. Khoa Cấp cứu nằm ở cổng riêng để thuận tiện cho xe cứu thương.",
+              "keywords": [
+                "cấp cứu",
+                "trường",
+                "hợp",
+                "cấp",
+                "cứu",
+                "hoạt",
+                "động",
+                "khoa"
+              ],
+              "alt_questions": [
+                "Nhờ tư vấn giúp trường hợp cấp cứu thì đến đâu, có hoạt động 24/24 không.",
+                "Dạ, trường hợp cấp cứu thì đến đâu, có hoạt động 24/24 không ạ?",
+                "Cho em hỏi trường hợp cấp cứu thì đến đâu, có hoạt động 24/24 không vậy ạ?",
+                "Cho mình hỏi trường hợp cấp cứu thì đến đâu, có hoạt động 24/24 không ạ?"
+              ]
+            },
+            {
+              "id": "kham_benh_016",
+              "question": "Trường hợp cấp cứu thì mức hưởng BHYT thế nào?",
+              "answer": "Người tham gia BHYT được hưởng 100% mức hưởng khi khám, chữa bệnh tại bất kỳ cơ sở khám chữa bệnh nào trong trường hợp cấp cứu, không phân biệt đúng tuyến hay trái tuyến.",
+              "keywords": [
+                "cấp cứu",
+                "mức hưởng",
+                "trái tuyến",
+                "đúng tuyến",
+                "trường",
+                "hợp",
+                "cấp",
+                "cứu"
+              ],
+              "alt_questions": [
+                "Trường hợp cấp cứu thì mức hưởng bảo hiểm y tế thế nào vậy?",
+                "Bệnh viện cho hỏi trường hợp cấp cứu thì mức hưởng bảo hiểm y tế thế nào?",
+                "Em muốn hỏi trường hợp cấp cứu thì mức hưởng bảo hiểm y tế thế nào.",
+                "Cho em hỏi trường hợp cấp cứu thì mức hưởng bảo hiểm y tế thế nào vậy ạ?"
+              ]
+            }
+          ]
+        },
+        {
+          "category": "Xét nghiệm, chẩn đoán hình ảnh",
+          "faqs": [
+            {
+              "id": "kham_benh_017",
+              "question": "Tôi cần làm xét nghiệm thì quy trình ra sao?",
+              "answer": "Sau khi bác sĩ chỉ định xét nghiệm, bạn được lấy mẫu bệnh phẩm theo hướng dẫn của điều dưỡng. Mẫu được chạy trên máy xét nghiệm, kết quả sau đó được cập nhật và trả về phòng khám/khoa nội trú trên hệ thống, đồng thời hiển thị trên ứng dụng của bạn/bác sĩ.",
+              "keywords": [
+                "xét nghiệm",
+                "phòng khám",
+                "nội trú",
+                "xét",
+                "nghiệm",
+                "quy",
+                "trình",
+                "sau"
+              ],
+              "alt_questions": [
+                "Ad cho em hỏi tôi cần làm xét nghiệm thì quy trình ra sao với?",
+                "Không biết tôi cần làm xét nghiệm thì quy trình ra sao nhỉ?",
+                "Mình muốn biết tôi cần làm xét nghiệm thì quy trình ra sao.",
+                "Xin chào, tôi cần làm xét nghiệm thì quy trình ra sao ạ?"
+              ]
+            },
+            {
+              "id": "kham_benh_018",
+              "question": "Chụp X-quang/siêu âm/CT cần chuẩn bị gì?",
+              "answer": "Tùy loại chỉ định sẽ có yêu cầu khác nhau, ví dụ: siêu âm túi mật cần nhịn ăn trước; siêu âm hệ tiết niệu/bụng tổng quát cần nhịn tiểu để bàng quang căng. Nhân viên kỹ thuật sẽ hướng dẫn cụ thể khi bạn đến phòng chụp/siêu âm. Sau khi có kết quả, bạn được trả film/kết quả kèm hướng dẫn mang về nơi khám ban đầu hoặc khoa đang điều trị.",
+              "keywords": [
+                "chụp",
+                "quang",
+                "siêu",
+                "chuẩn",
+                "tùy",
+                "loại",
+                "chỉ",
+                "định"
+              ],
+              "alt_questions": [
+                "Có ai biết chụp X-quang/siêu âm/CT cần chuẩn bị gì không?",
+                "Chụp X-quang/siêu âm/CT cần chuẩn bị gì vậy?",
+                "Em muốn hỏi chụp X-quang/siêu âm/CT cần chuẩn bị gì.",
+                "Cho mình hỏi chụp X-quang/siêu âm/CT cần chuẩn bị gì ạ?"
+              ]
+            }
+          ]
+        },
+        {
+          "category": "Viện phí",
+          "faqs": [
+            {
+              "id": "kham_benh_019",
+              "question": "Giá khám bệnh hiện tại là bao nhiêu?",
+              "answer": "Theo Quyết định số 166/QĐ-BVTM (hiệu lực từ 01/6/2026): Khám bệnh ngày làm việc 45.000đ (phần không thuộc BHYT thanh toán); Khám ngoài giờ hoặc thứ 7/chủ nhật theo yêu cầu: 45.000đ + 105.000đ dịch vụ theo yêu cầu; Yêu cầu bác sĩ CKII khám: 45.000đ + 110.000đ; Yêu cầu bác sĩ CKI/Thạc sĩ/Bác sĩ điều trị khám: 45.000đ + 95.000đ; Hội chẩn ca bệnh khó: 200.000đ/ca. Nếu khám nhiều chuyên khoa trong cùng lần đến khám, từ lần khám thứ 2 chỉ tính 30% mức giá một lần khám, tổng chi phí khám tối đa không quá 2 lần mức giá một lần khám. Với các dịch vụ kỹ thuật/xét nghiệm cụ thể, vui lòng liên hệ quầy thu phí hoặc website bệnh viện để biết giá chi tiết.",
+              "keywords": [
+                "bệnh viện",
+                "khám bệnh",
+                "xét nghiệm",
+                "thanh toán",
+                "giá",
+                "khám",
+                "bệnh",
+                "hiện"
+              ],
+              "alt_questions": [
+                "Nhờ tư vấn giúp giá đi khám hiện tại là bao nhiêu.",
+                "Cho mình hỏi giá đi khám hiện tại là bao nhiêu ạ?",
+                "Giá đi khám hiện tại là bao nhiêu ạ?",
+                "Không biết giá đi khám hiện tại là bao nhiêu nhỉ?"
+              ]
+            },
+            {
+              "id": "kham_benh_020",
+              "question": "Thanh toán viện phí ở đâu, như thế nào?",
+              "answer": "Đối với khám ngoại trú: nhân viên thu ngân duyệt đơn thuốc BHYT (nếu có), cho bạn ký bảng kê BHYT, thu phần chi phí dịch vụ/đồng chi trả (nếu có) và xuất hóa đơn. Đối với điều trị nội trú: sau khi hoàn tất điều trị, bạn ra quầy thu ngân thanh toán viện phí nội trú, nhận hóa đơn và bảng kê chi phí.",
+              "keywords": [
+                "viện phí",
+                "đồng chi trả",
+                "thanh toán",
+                "nội trú",
+                "ngoại trú",
+                "thanh",
+                "toán",
+                "viện"
+              ],
+              "alt_questions": [
+                "Cho tôi hỏi thanh toán tiền khám ở đâu, như thế nào không ạ?",
+                "Xin chào, thanh toán chi phí khám ở đâu, như thế nào ạ?",
+                "Cho mình hỏi thanh toán tiền khám ở đâu, như thế nào ạ?",
+                "Không biết thanh toán tiền khám ở đâu, như thế nào nhỉ?"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "module_id": "lich_hen",
+      "module_name": "Tra cứu lịch hẹn khám",
+      "categories": [
+        {
+          "category": "Lịch hẹn",
+          "faqs": [
+            {
+              "id": "lich_hen_001",
+              "question": "Làm sao để biết lịch hẹn khám của tôi?",
+              "answer": "Nếu bạn đặt lịch qua ứng dụng YouMed, lịch hẹn sẽ hiển thị trong mục lịch sử đặt khám của ứng dụng kèm mã QR. Nếu có giấy hẹn tái khám do bác sĩ cấp, vui lòng giữ giấy hẹn này khi đến khám lại.",
+              "keywords": [
+                "lịch hẹn",
+                "tái khám",
+                "lịch",
+                "hẹn",
+                "khám",
+                "đặt",
+                "qua",
+                "ứng"
+              ],
+              "alt_questions": [
+                "Cho em hỏi làm sao để biết giờ hẹn khám của tôi vậy ạ?",
+                "Làm sao để biết giờ hẹn khám của tôi vậy?",
+                "Xin chào, làm sao để biết giờ hẹn khám của tôi ạ?",
+                "Dạ, làm sao để biết giờ hẹn khám của tôi ạ?",
+                "Cho tôi hỏi làm sao để biết giờ hẹn khám của tôi không ạ?",
+                "Nhờ tư vấn giúp làm sao để biết giờ hẹn khám của tôi.",
+                "Làm sao để biết giờ hẹn khám của tôi ạ?",
+                "Bệnh viện cho hỏi làm sao để biết giờ hẹn khám của tôi?",
+                "Không biết làm sao để biết giờ hẹn khám của tôi nhỉ?",
+                "Em muốn hỏi làm sao để biết giờ hẹn khám của tôi.",
+                "Có ai biết làm sao để biết giờ hẹn khám của tôi không?",
+                "Ad cho em hỏi làm sao để biết giờ hẹn khám của tôi với?",
+                "Cho mình hỏi làm sao để biết giờ hẹn khám của tôi ạ?",
+                "Mình muốn biết làm sao để biết giờ hẹn khám của tôi.",
+                "Làm sao để biết giờ hẹn khám của tôi?"
+              ]
+            },
+            {
+              "id": "lich_hen_002",
+              "question": "Tôi muốn đổi/hủy lịch hẹn thì làm sao?",
+              "answer": "Bạn có thể vào ứng dụng YouMed hoặc website bệnh viện, chọn lịch hẹn đã đặt để đổi giờ hoặc hủy. Nếu cần hỗ trợ thêm, vui lòng liên hệ tổng đài/quầy tiếp nhận của bệnh viện.",
+              "keywords": [
+                "bệnh viện",
+                "lịch hẹn",
+                "đổi",
+                "hủy",
+                "lịch",
+                "hẹn",
+                "vào",
+                "ứng"
+              ],
+              "alt_questions": [
+                "Ad cho em hỏi tôi muốn đổi/hủy giờ hẹn thì làm sao với?",
+                "Cho em hỏi tôi muốn đổi/hủy giờ hẹn thì làm sao vậy ạ?",
+                "Cho mình hỏi tôi muốn đổi/hủy giờ hẹn thì làm sao ạ?",
+                "Tôi muốn đổi/hủy giờ hẹn thì làm sao ạ?",
+                "Dạ, tôi muốn đổi/hủy giờ hẹn thì làm sao ạ?",
+                "Xin chào, tôi muốn đổi/hủy giờ hẹn thì làm sao ạ?",
+                "Em muốn hỏi tôi muốn đổi/hủy giờ hẹn thì làm sao.",
+                "Cho tôi hỏi tôi muốn đổi/hủy giờ hẹn thì làm sao không ạ?",
+                "Tôi muốn đổi/hủy giờ hẹn thì làm sao vậy?",
+                "Có ai biết tôi muốn đổi/hủy giờ hẹn thì làm sao không?",
+                "Mình muốn biết tôi muốn đổi/hủy giờ hẹn thì làm sao.",
+                "Không biết tôi muốn đổi/hủy giờ hẹn thì làm sao nhỉ?",
+                "Tôi muốn đổi/hủy giờ hẹn thì làm sao?",
+                "Bệnh viện cho hỏi tôi muốn đổi/hủy giờ hẹn thì làm sao?",
+                "Nhờ tư vấn giúp tôi muốn đổi/hủy giờ hẹn thì làm sao."
+              ]
+            },
+            {
+              "id": "lich_hen_003",
+              "question": "Tôi đến muộn so với giờ hẹn thì có sao không?",
+              "answer": "Bạn nên đến trước giờ hẹn 15–30 phút để làm thủ tục. Nếu đến muộn, vui lòng liên hệ quầy tiếp nhận YouMed để được hỗ trợ sắp xếp lại thứ tự khám.",
+              "keywords": [
+                "muộn",
+                "giờ",
+                "hẹn",
+                "trước",
+                "phút",
+                "thủ",
+                "tục",
+                "vui"
+              ],
+              "alt_questions": [
+                "Không biết tôi đến muộn so với lịch hẹn thì có sao không nhỉ?",
+                "Tôi đến muộn so với lịch hẹn thì có sao không vậy?",
+                "Dạ, tôi đến muộn so với lịch hẹn thì có sao không ạ?",
+                "Nhờ tư vấn giúp tôi đến muộn so với lịch hẹn thì có sao không.",
+                "Tôi đến muộn so với lịch hẹn thì có sao không ạ?",
+                "Em muốn hỏi tôi đến muộn so với lịch hẹn thì có sao không.",
+                "Bệnh viện cho hỏi tôi đến muộn so với lịch hẹn thì có sao không?",
+                "Mình muốn biết tôi đến muộn so với lịch hẹn thì có sao không.",
+                "Cho em hỏi tôi đến muộn so với lịch hẹn thì có sao không vậy ạ?",
+                "Cho mình hỏi tôi đến muộn so với lịch hẹn thì có sao không ạ?",
+                "Tôi đến muộn so với lịch hẹn thì có sao không?",
+                "Xin chào, tôi đến muộn so với lịch hẹn thì có sao không ạ?",
+                "Ad cho em hỏi tôi đến muộn so với lịch hẹn thì có sao không với?"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "module_id": "bhyt",
+      "module_name": "Bảo hiểm y tế (BHYT)",
+      "categories": [
+        {
+          "category": "Giấy tờ, thủ tục",
+          "faqs": [
+            {
+              "id": "bhyt_001",
+              "question": "Khi khám BHYT cần mang giấy tờ gì?",
+              "answer": "Theo Nghị định 75/2023/NĐ-CP sửa đổi Nghị định 146/2018/NĐ-CP: cần thẻ BHYT có ảnh hoặc CCCD (kể cả khi thẻ BHYT chưa có ảnh, miễn xuất trình CCCD/giấy tờ tùy thân có ảnh khác). Trẻ em dưới 6 tuổi chỉ cần xuất trình thẻ BHYT, hoặc bản sao giấy chứng sinh/giấy khai sinh nếu chưa có thẻ. Trường hợp đang chờ cấp lại/đổi thẻ: xuất trình giấy hẹn cấp lại/đổi thẻ kèm giấy tờ chứng minh nhân thân. Trường hợp chuyển tuyến: cần giấy chuyển tuyến theo mẫu quy định. Trường hợp cấp cứu: được khám ở bất kỳ cơ sở nào, xuất trình giấy tờ trước khi ra viện.",
+              "keywords": [
+                "thẻ bhyt",
+                "chuyển tuyến",
+                "giấy chuyển tuyến",
+                "cấp cứu",
+                "ra viện",
+                "khám",
+                "bhyt",
+                "mang"
+              ],
+              "alt_questions": [
+                "Khi khám BHYT cần mang hồ sơ gì ạ?",
+                "Nhờ tư vấn giúp khi khám BHYT cần mang hồ sơ gì.",
+                "Cho em hỏi khi khám bảo hiểm y tế cần mang giấy tờ gì vậy ạ?",
+                "Có ai biết khi khám BHYT cần mang hồ sơ gì không?",
+                "Ad cho em hỏi khi khám bảo hiểm y tế cần mang giấy tờ gì với?",
+                "Cho em hỏi khi khám BHYT cần mang hồ sơ gì vậy ạ?",
+                "Khi khám bảo hiểm y tế cần mang giấy tờ gì ạ?",
+                "Không biết khi khám bảo hiểm y tế cần mang giấy tờ gì nhỉ?",
+                "Nhờ tư vấn giúp khi khám bảo hiểm y tế cần mang giấy tờ gì.",
+                "Em muốn hỏi khi khám bảo hiểm y tế cần mang giấy tờ gì.",
+                "Mình muốn biết khi khám bảo hiểm y tế cần mang giấy tờ gì."
+              ]
+            },
+            {
+              "id": "bhyt_002",
+              "question": "Tôi có thể dùng CCCD thay thẻ BHYT khi đi khám không?",
+              "answer": "Được. Theo Nghị định 75/2023/NĐ-CP (hiệu lực từ 03/12/2023), người tham gia BHYT có thể xuất trình CCCD thay cho thẻ BHYT khi khám chữa bệnh. Bệnh viện sẽ tự sao chụp giấy tờ cần thiết, bạn không phải tự sao chụp hoặc trả phí cho việc này.",
+              "keywords": [
+                "bệnh viện",
+                "thẻ bhyt",
+                "dùng",
+                "cccd",
+                "thay",
+                "thẻ",
+                "bhyt",
+                "khám"
+              ],
+              "alt_questions": [
+                "Cho em hỏi tôi có thể dùng CCCD thay thẻ BHYT khi khám bệnh không vậy ạ?",
+                "Xin chào, tôi có thể dùng căn cước công dân thay thẻ BHYT khi đi khám không ạ?",
+                "Dạ, tôi có thể dùng CCCD thay thẻ BHYT khi khám bệnh không ạ?",
+                "Nhờ tư vấn giúp tôi có thể dùng căn cước công dân thay thẻ BHYT khi đi khám không.",
+                "Mình muốn biết tôi có thể dùng CCCD thay thẻ bảo hiểm y tế khi đi khám không.",
+                "Cho em hỏi tôi có thể dùng căn cước công dân thay thẻ BHYT khi đi khám không vậy ạ?",
+                "Bệnh viện cho hỏi tôi có thể dùng căn cước công dân thay thẻ BHYT khi đi khám không?",
+                "Em muốn hỏi tôi có thể dùng CCCD thay thẻ bảo hiểm y tế khi đi khám không.",
+                "Bệnh viện cho hỏi tôi có thể dùng CCCD thay thẻ BHYT khi khám bệnh không?",
+                "Nhờ tư vấn giúp tôi có thể dùng CCCD thay thẻ bảo hiểm y tế khi đi khám không."
+              ]
+            },
+            {
+              "id": "bhyt_003",
+              "question": "Tôi có thể dùng VNeID/VssID để xuất trình BHYT không?",
+              "answer": "Được. Bạn có thể xuất trình thông tin BHYT đã tích hợp trên ứng dụng VNeID hoặc VssID thay cho thẻ giấy.",
+              "keywords": [
+                "ứng dụng vneid",
+                "tích hợp",
+                "dùng",
+                "vneid",
+                "vssid",
+                "xuất",
+                "trình",
+                "bhyt"
+              ],
+              "alt_questions": [
+                "Tôi có thể dùng VNeID/VssID để xuất trình bảo hiểm y tế không ạ?",
+                "Bệnh viện cho hỏi tôi có thể dùng VNeID/VssID để xuất trình bảo hiểm y tế không?",
+                "Ad cho em hỏi tôi có thể dùng VNeID/VssID để xuất trình bảo hiểm y tế không với?",
+                "Mình muốn biết tôi có thể dùng VNeID/VssID để xuất trình bảo hiểm y tế không.",
+                "Cho em hỏi tôi có thể dùng VNeID/VssID để xuất trình bảo hiểm y tế không vậy ạ?",
+                "Không biết tôi có thể dùng VNeID/VssID để xuất trình bảo hiểm y tế không nhỉ?",
+                "Dạ, tôi có thể dùng VNeID/VssID để xuất trình bảo hiểm y tế không ạ?",
+                "Tôi có thể dùng VNeID/VssID để xuất trình bảo hiểm y tế không vậy?",
+                "Em muốn hỏi tôi có thể dùng VNeID/VssID để xuất trình bảo hiểm y tế không.",
+                "Cho mình hỏi tôi có thể dùng VNeID/VssID để xuất trình bảo hiểm y tế không ạ?"
+              ]
+            }
+          ]
+        },
+        {
+          "category": "Mức hưởng",
+          "faqs": [
+            {
+              "id": "bhyt_004",
+              "question": "Mức hưởng BHYT khi khám đúng tuyến là bao nhiêu?",
+              "answer": "Tùy đối tượng và nơi khám, mức hưởng dao động từ 80% đến 100% chi phí trong phạm vi BHYT. Một số trường hợp được hưởng 100% gồm: khám/chữa bệnh tại cơ sở cấp ban đầu, khám/chữa bệnh nội trú tại cấp cơ bản, trường hợp cấp cứu, bệnh hiếm/bệnh hiểm nghèo theo quy định của Bộ Y tế, và một số đối tượng ưu tiên (người có công, trẻ em dưới 6 tuổi, hộ nghèo ở vùng khó khăn...).",
+              "keywords": [
+                "cấp cứu",
+                "mức hưởng",
+                "đúng tuyến",
+                "nội trú",
+                "mức",
+                "hưởng",
+                "bhyt",
+                "khám"
+              ],
+              "alt_questions": [
+                "Cho tôi hỏi mức hưởng bảo hiểm y tế khi khám đúng tuyến là bao nhiêu không ạ?",
+                "Mình muốn biết mức hưởng bảo hiểm y tế khi khám đúng tuyến là bao nhiêu.",
+                "Nhờ tư vấn giúp mức hưởng bảo hiểm y tế khi khám đúng tuyến là bao nhiêu.",
+                "Cho mình hỏi mức hưởng bảo hiểm y tế khi khám đúng tuyến là bao nhiêu ạ?",
+                "Xin chào, mức hưởng bảo hiểm y tế khi khám đúng tuyến là bao nhiêu ạ?",
+                "Ad cho em hỏi mức hưởng bảo hiểm y tế khi khám đúng tuyến là bao nhiêu với?",
+                "Em muốn hỏi mức hưởng bảo hiểm y tế khi khám đúng tuyến là bao nhiêu.",
+                "Bệnh viện cho hỏi mức hưởng bảo hiểm y tế khi khám đúng tuyến là bao nhiêu?",
+                "Mức hưởng bảo hiểm y tế khi khám đúng tuyến là bao nhiêu?",
+                "Không biết mức hưởng bảo hiểm y tế khi khám đúng tuyến là bao nhiêu nhỉ?"
+              ]
+            },
+            {
+              "id": "bhyt_005",
+              "question": "Khám trái tuyến thì BHYT chi trả bao nhiêu?",
+              "answer": "Từ ngày 01/7/2026, khám chữa bệnh ngoại trú trái tuyến tại cơ sở cấp cơ bản hoặc cấp chuyên sâu (mà trước 01/01/2025 đã được xác định là tuyến tỉnh/trung ương) được quỹ BHYT thanh toán 50% mức hưởng (một số bệnh/nhóm bệnh đặc biệt theo Thông tư 01/2025/TT-BYT vẫn được 100%). Khi khám cấp cứu, luôn được hưởng 100% mức hưởng bất kể tuyến.",
+              "keywords": [
+                "cấp cứu",
+                "mức hưởng",
+                "trái tuyến",
+                "thanh toán",
+                "ngoại trú",
+                "khám",
+                "trái",
+                "tuyến"
+              ],
+              "alt_questions": [
+                "Xin chào, khám trái tuyến thì bảo hiểm y tế chi trả bao nhiêu ạ?",
+                "Khám trái tuyến thì bảo hiểm y tế chi trả bao nhiêu vậy?",
+                "Khám trái tuyến thì bảo hiểm y tế chi trả bao nhiêu ạ?",
+                "Dạ, khám trái tuyến thì bảo hiểm y tế chi trả bao nhiêu ạ?",
+                "Không biết khám trái tuyến thì bảo hiểm y tế chi trả bao nhiêu nhỉ?",
+                "Bệnh viện cho hỏi khám trái tuyến thì bảo hiểm y tế chi trả bao nhiêu?",
+                "Cho tôi hỏi khám trái tuyến thì bảo hiểm y tế chi trả bao nhiêu không ạ?",
+                "Em muốn hỏi khám trái tuyến thì bảo hiểm y tế chi trả bao nhiêu.",
+                "Nhờ tư vấn giúp khám trái tuyến thì bảo hiểm y tế chi trả bao nhiêu.",
+                "Cho em hỏi khám trái tuyến thì bảo hiểm y tế chi trả bao nhiêu vậy ạ?"
+              ]
+            },
+            {
+              "id": "bhyt_006",
+              "question": "Khám BHYT dưới bao nhiêu tiền thì không phải đóng?",
+              "answer": "Từ 01/7/2026, nếu chi phí một lần khám/chữa bệnh BHYT thấp hơn 15% mức lương cơ sở (hiện mức lương cơ sở là 2.530.000 đồng/tháng), tức dưới 379.500 đồng, bạn được BHYT thanh toán 100%, không phải tự trả thêm.",
+              "keywords": [
+                "thanh toán",
+                "khám",
+                "bhyt",
+                "dưới",
+                "tiền",
+                "đóng",
+                "2026",
+                "chi"
+              ],
+              "alt_questions": [
+                "Không biết khám bảo hiểm y tế dưới bao nhiêu tiền thì không phải đóng nhỉ?",
+                "Khám bảo hiểm y tế dưới bao nhiêu tiền thì không phải đóng ạ?",
+                "Em muốn hỏi khám bảo hiểm y tế dưới bao nhiêu tiền thì không phải đóng.",
+                "Cho mình hỏi khám bảo hiểm y tế dưới bao nhiêu tiền thì không phải đóng ạ?",
+                "Khám bảo hiểm y tế dưới bao nhiêu tiền thì không phải đóng?",
+                "Cho em hỏi khám bảo hiểm y tế dưới bao nhiêu tiền thì không phải đóng vậy ạ?",
+                "Dạ, khám bảo hiểm y tế dưới bao nhiêu tiền thì không phải đóng ạ?",
+                "Bệnh viện cho hỏi khám bảo hiểm y tế dưới bao nhiêu tiền thì không phải đóng?",
+                "Khám bảo hiểm y tế dưới bao nhiêu tiền thì không phải đóng vậy?",
+                "Ad cho em hỏi khám bảo hiểm y tế dưới bao nhiêu tiền thì không phải đóng với?"
+              ]
+            }
+          ]
+        },
+        {
+          "category": "Chuyển tuyến",
+          "faqs": [
+            {
+              "id": "bhyt_007",
+              "question": "Khi nào tôi được chuyển tuyến lên bệnh viện cấp cao hơn?",
+              "answer": "Bạn được chuyển tuyến lên khi: bệnh không phù hợp với năng lực chẩn đoán/điều trị của cơ sở hiện tại, hoặc cơ sở hiện tại không đủ điều kiện điều trị do yếu tố khách quan, hoặc bệnh viện tuyến trên liền kề không có kỹ thuật phù hợp nên phải chuyển vượt cấp. Trước khi chuyển, bạn sẽ được hội chẩn và có chỉ định chuyển tuyến từ bác sĩ.",
+              "keywords": [
+                "bệnh viện",
+                "chuyển tuyến",
+                "chuyển",
+                "tuyến",
+                "lên",
+                "bệnh",
+                "viện",
+                "cấp"
+              ],
+              "alt_questions": [
+                "Dạ, khi nào tôi được chuyển viện lên bệnh viện cấp cao hơn ạ?",
+                "Có ai biết khi nào tôi được chuyển viện lên bệnh viện cấp cao hơn không?",
+                "Không biết khi nào tôi được chuyển viện lên bệnh viện cấp cao hơn nhỉ?",
+                "Khi nào tôi được chuyển viện lên bệnh viện cấp cao hơn ạ?",
+                "Bệnh viện cho hỏi khi nào tôi được chuyển viện lên bệnh viện cấp cao hơn?",
+                "Mình muốn biết khi nào tôi được chuyển viện lên bệnh viện cấp cao hơn.",
+                "Khi nào tôi được chuyển viện lên bệnh viện cấp cao hơn vậy?",
+                "Cho em hỏi khi nào tôi được chuyển viện lên bệnh viện cấp cao hơn vậy ạ?",
+                "Khi nào tôi được chuyển viện lên bệnh viện cấp cao hơn?",
+                "Cho mình hỏi khi nào tôi được chuyển viện lên bệnh viện cấp cao hơn ạ?"
+              ]
+            },
+            {
+              "id": "bhyt_008",
+              "question": "Tôi muốn tự yêu cầu chuyển tuyến mà không đủ điều kiện theo quy định thì được không?",
+              "answer": "Được. Nếu bạn hoặc người đại diện hợp pháp vẫn muốn chuyển tuyến dù không đáp ứng điều kiện chuyên môn, bệnh viện vẫn giải quyết để bảo đảm quyền lựa chọn nơi khám của bạn. Tuy nhiên, bệnh viện sẽ thông báo trước cho bạn về việc mức hưởng BHYT sẽ giảm khi khám không đúng tuyến.",
+              "keywords": [
+                "bệnh viện",
+                "chuyển tuyến",
+                "mức hưởng",
+                "đúng tuyến",
+                "yêu",
+                "cầu",
+                "chuyển",
+                "tuyến"
+              ],
+              "alt_questions": [
+                "Ad cho em hỏi tôi muốn tự yêu cầu chuyển viện mà không đủ điều kiện theo quy định thì được không với?",
+                "Không biết tôi muốn tự yêu cầu chuyển viện mà không đủ điều kiện theo quy định thì được không nhỉ?",
+                "Nhờ tư vấn giúp tôi muốn tự yêu cầu chuyển viện mà không đủ điều kiện theo quy định thì được không.",
+                "Tôi muốn tự yêu cầu chuyển viện mà không đủ điều kiện theo quy định thì được không vậy?",
+                "Em muốn hỏi tôi muốn tự yêu cầu chuyển viện mà không đủ điều kiện theo quy định thì được không.",
+                "Dạ, tôi muốn tự yêu cầu chuyển viện mà không đủ điều kiện theo quy định thì được không ạ?",
+                "Bệnh viện cho hỏi tôi muốn tự yêu cầu chuyển viện mà không đủ điều kiện theo quy định thì được không?",
+                "Cho mình hỏi tôi muốn tự yêu cầu chuyển viện mà không đủ điều kiện theo quy định thì được không ạ?",
+                "Mình muốn biết tôi muốn tự yêu cầu chuyển viện mà không đủ điều kiện theo quy định thì được không.",
+                "Tôi muốn tự yêu cầu chuyển viện mà không đủ điều kiện theo quy định thì được không ạ?"
+              ]
+            },
+            {
+              "id": "bhyt_009",
+              "question": "Giấy chuyển tuyến có giá trị bao lâu?",
+              "answer": "Giấy chuyển tuyến có giá trị sử dụng đến hết ngày 31 tháng 12 của năm cấp. Nếu đến hết ngày 31/12 mà đợt điều trị chưa kết thúc, bạn vẫn được tiếp tục sử dụng giấy chuyển tuyến đó cho đến hết đợt điều trị.",
+              "keywords": [
+                "chuyển tuyến",
+                "giấy chuyển tuyến",
+                "giấy",
+                "chuyển",
+                "tuyến",
+                "giá",
+                "trị",
+                "dụng"
+              ],
+              "alt_questions": [
+                "Giấy chuyển viện có giá trị bao lâu vậy?",
+                "Dạ, giấy chuyển viện có giá trị bao lâu ạ?",
+                "Mình muốn biết giấy chuyển viện có giá trị bao lâu.",
+                "Bệnh viện cho hỏi giấy chuyển viện có giá trị bao lâu?",
+                "Xin chào, giấy chuyển viện có giá trị bao lâu ạ?",
+                "Nhờ tư vấn giúp giấy chuyển viện có giá trị bao lâu.",
+                "Giấy chuyển viện có giá trị bao lâu ạ?",
+                "Có ai biết giấy chuyển viện có giá trị bao lâu không?",
+                "Cho mình hỏi giấy chuyển viện có giá trị bao lâu ạ?",
+                "Cho em hỏi giấy chuyển viện có giá trị bao lâu vậy ạ?"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "module_id": "sskdt",
+      "module_name": "Sổ sức khỏe điện tử (VNeID)",
+      "categories": [
+        {
+          "category": "Cài đặt và đăng ký VNeID",
+          "faqs": [
+            {
+              "id": "sskdt_001",
+              "question": "Làm sao để cài đặt và đăng ký tài khoản VNeID?",
+              "answer": "Bước 1: Tải ứng dụng 'VNeID' từ CH Play (Android) hoặc App Store (iOS). Bước 2: Mở ứng dụng, chọn đăng ký tài khoản, nhập số định danh cá nhân và số điện thoại. Bước 3: Quét mã QR trên CCCD gắn chip để hệ thống tự điền thông tin (hoặc nhập tay nếu không quét được). Bước 4: Xác thực OTP gửi về điện thoại, sau đó đặt mật khẩu để hoàn tất đăng ký. Bước 5: Đăng nhập bằng số định danh cá nhân và mật khẩu.",
+              "keywords": [
+                "cài",
+                "đặt",
+                "đăng",
+                "tài",
+                "khoản",
+                "vneid",
+                "bước",
+                "tải"
+              ],
+              "alt_questions": [
+                "Cho tôi hỏi làm sao để cài đặt và đăng ký tài khoản VNeID không ạ?",
+                "Bệnh viện cho hỏi làm sao để cài đặt và đăng ký tài khoản VNeID?",
+                "Làm sao để cài đặt và đăng ký tài khoản VNeID vậy?",
+                "Cho mình hỏi làm sao để cài đặt và đăng ký tài khoản VNeID ạ?",
+                "Có ai biết làm sao để cài đặt và đăng ký tài khoản VNeID không?",
+                "Xin chào, làm sao để cài đặt và đăng ký tài khoản VNeID ạ?",
+                "Em muốn hỏi làm sao để cài đặt và đăng ký tài khoản VNeID.",
+                "Không biết làm sao để cài đặt và đăng ký tài khoản VNeID nhỉ?",
+                "Dạ, làm sao để cài đặt và đăng ký tài khoản VNeID ạ?",
+                "Ad cho em hỏi làm sao để cài đặt và đăng ký tài khoản VNeID với?",
+                "Làm sao để cài đặt và đăng ký tài khoản VNeID ạ?",
+                "Cho em hỏi làm sao để cài đặt và đăng ký tài khoản VNeID vậy ạ?"
+              ]
+            },
+            {
+              "id": "sskdt_002",
+              "question": "Tài khoản định danh mức 1 và mức 2 khác nhau thế nào, cần đăng ký sao?",
+              "answer": "Mức 1: đăng ký ngay trên app bằng cách quét QR CCCD, chụp ảnh chân dung theo hướng dẫn, xác nhận thông tin. Mức 2: cần chuẩn bị CCCD gắn chip và các giấy tờ muốn tích hợp (thẻ BHYT, giấy phép lái xe...), sau đó đến trực tiếp cơ quan Công an tại địa phương để được phê duyệt và cấp tài khoản mức 2; sau khi hồ sơ 'Đạt' sẽ nhận SMS thông báo. Để sử dụng đầy đủ tính năng Sổ sức khỏe điện tử (xem lịch sử khám, tích hợp BHYT...), cần có tài khoản VNeID mức độ 2.",
+              "keywords": [
+                "thẻ bhyt",
+                "sổ sức khỏe điện tử",
+                "tích hợp",
+                "tài",
+                "khoản",
+                "định",
+                "danh",
+                "mức"
+              ],
+              "alt_questions": [
+                "Em muốn hỏi tài khoản định danh mức 1 và mức 2 khác nhau thế nào, cần đăng ký sao.",
+                "Xin chào, tài khoản định danh mức 1 và mức 2 khác nhau thế nào, cần đăng ký sao ạ?",
+                "Cho em hỏi tài khoản định danh mức 1 và mức 2 khác nhau thế nào, cần đăng ký sao vậy ạ?",
+                "Không biết tài khoản định danh mức 1 và mức 2 khác nhau thế nào, cần đăng ký sao nhỉ?",
+                "Có ai biết tài khoản định danh mức 1 và mức 2 khác nhau thế nào, cần đăng ký sao không?",
+                "Ad cho em hỏi tài khoản định danh mức 1 và mức 2 khác nhau thế nào, cần đăng ký sao với?",
+                "Cho mình hỏi tài khoản định danh mức 1 và mức 2 khác nhau thế nào, cần đăng ký sao ạ?",
+                "Tài khoản định danh mức 1 và mức 2 khác nhau thế nào, cần đăng ký sao ạ?",
+                "Mình muốn biết tài khoản định danh mức 1 và mức 2 khác nhau thế nào, cần đăng ký sao.",
+                "Dạ, tài khoản định danh mức 1 và mức 2 khác nhau thế nào, cần đăng ký sao ạ?",
+                "Cho tôi hỏi tài khoản định danh mức 1 và mức 2 khác nhau thế nào, cần đăng ký sao không ạ?",
+                "Bệnh viện cho hỏi tài khoản định danh mức 1 và mức 2 khác nhau thế nào, cần đăng ký sao?"
+              ]
+            }
+          ]
+        },
+        {
+          "category": "Tích hợp thẻ BHYT và xem Sổ sức khỏe điện tử",
+          "faqs": [
+            {
+              "id": "sskdt_003",
+              "question": "Làm sao để tích hợp thẻ BHYT vào VNeID?",
+              "answer": "Đăng nhập VNeID mức 2 → chọn 'Ví giấy tờ' → 'Tích hợp giấy tờ' → 'Tạo mới yêu cầu' → chọn 'Thẻ bảo hiểm y tế' → chọn đơn vị cấp thẻ (BHXH Việt Nam/BHXH Công an nhân dân) → nhập đúng số thẻ BHYT (10 hoặc 15 ký tự) → tích chọn xác nhận thông tin đúng → ấn 'Gửi yêu cầu'. Lưu ý: mỗi ngày chỉ được gửi tối đa 3 yêu cầu tích hợp thẻ BHYT, nếu vượt quá sẽ phải thử lại vào ngày sau.",
+              "keywords": [
+                "bảo hiểm y tế",
+                "thẻ bhyt",
+                "tích hợp",
+                "tích",
+                "hợp",
+                "thẻ",
+                "bhyt",
+                "vào"
+              ],
+              "alt_questions": [
+                "Em muốn hỏi làm sao để tích hợp thẻ bảo hiểm y tế vào VNeID.",
+                "Xin chào, làm sao để tích hợp thẻ bảo hiểm y tế vào VNeID ạ?",
+                "Không biết làm sao để tích hợp thẻ bảo hiểm y tế vào VNeID nhỉ?",
+                "Nhờ tư vấn giúp làm sao để tích hợp thẻ bảo hiểm y tế vào VNeID.",
+                "Làm sao để tích hợp thẻ bảo hiểm y tế vào VNeID ạ?",
+                "Cho em hỏi làm sao để tích hợp thẻ bảo hiểm y tế vào VNeID vậy ạ?",
+                "Làm sao để tích hợp thẻ bảo hiểm y tế vào VNeID?",
+                "Bệnh viện cho hỏi làm sao để tích hợp thẻ bảo hiểm y tế vào VNeID?",
+                "Mình muốn biết làm sao để tích hợp thẻ bảo hiểm y tế vào VNeID.",
+                "Có ai biết làm sao để tích hợp thẻ bảo hiểm y tế vào VNeID không?",
+                "Dạ, làm sao để tích hợp thẻ bảo hiểm y tế vào VNeID ạ?",
+                "Làm sao để tích hợp thẻ bảo hiểm y tế vào VNeID vậy?"
+              ]
+            },
+            {
+              "id": "sskdt_004",
+              "question": "Làm sao để xem Sổ sức khỏe điện tử trên VNeID?",
+              "answer": "Từ trang chủ tài khoản mức 2 → chọn nhóm 'Hồ sơ sức khỏe' → chọn 'Sổ sức khỏe điện tử' → nhập passcode xác thực. Sau khi vào, bạn có thể ấn 'Cập nhật dữ liệu' để lấy thông tin mới nhất, tìm theo năm để xem lịch sử khám chữa bệnh, và chọn vào từng lần khám để xem chi tiết: thông tin đợt khám, chẩn đoán xác định khi ra viện, kết quả cận lâm sàng, thuốc đã điều trị/đơn đã kê, tóm tắt hồ sơ bệnh án.",
+              "keywords": [
+                "sổ sức khỏe điện tử",
+                "ra viện",
+                "xem",
+                "sức",
+                "khỏe",
+                "điện",
+                "trên",
+                "vneid"
+              ],
+              "alt_questions": [
+                "Có ai biết làm sao để xem sổ sức khỏe điện tử VNeID trên VNeID không?",
+                "Làm sao để xem sổ sức khỏe điện tử VNeID trên VNeID vậy?",
+                "Làm sao để xem sổ sức khỏe điện tử VNeID trên VNeID?",
+                "Làm sao để xem sổ sức khỏe điện tử VNeID trên VNeID ạ?",
+                "Bệnh viện cho hỏi làm sao để xem sổ sức khỏe điện tử VNeID trên VNeID?",
+                "Cho em hỏi làm sao để xem sổ sức khỏe điện tử VNeID trên VNeID vậy ạ?",
+                "Nhờ tư vấn giúp làm sao để xem sổ sức khỏe điện tử VNeID trên VNeID.",
+                "Em muốn hỏi làm sao để xem sổ sức khỏe điện tử VNeID trên VNeID.",
+                "Cho tôi hỏi làm sao để xem sổ sức khỏe điện tử VNeID trên VNeID không ạ?",
+                "Ad cho em hỏi làm sao để xem sổ sức khỏe điện tử VNeID trên VNeID với?",
+                "Xin chào, làm sao để xem sổ sức khỏe điện tử VNeID trên VNeID ạ?",
+                "Không biết làm sao để xem sổ sức khỏe điện tử VNeID trên VNeID nhỉ?"
+              ]
+            }
+          ]
+        },
+        {
+          "category": "Sử dụng khi đi khám bệnh",
+          "faqs": [
+            {
+              "id": "sskdt_005",
+              "question": "Tôi có thể dùng Sổ sức khỏe điện tử VNeID thay sổ khám giấy không?",
+              "answer": "Được. Khi đi khám chữa bệnh, nếu đã có Sổ sức khỏe điện tử VNeID, bạn có thể xuất trình trực tiếp trên ứng dụng thay cho sổ khám giấy. Các thông tin trên VNeID (thông tin cá nhân, thẻ BHYT, lịch sử khám chữa bệnh, phiếu hẹn khám lại, giấy chuyển tuyến) có giá trị pháp lý như bản giấy.",
+              "keywords": [
+                "thẻ bhyt",
+                "chuyển tuyến",
+                "giấy chuyển tuyến",
+                "sổ sức khỏe điện tử",
+                "dùng",
+                "sức",
+                "khỏe",
+                "điện"
+              ],
+              "alt_questions": [
+                "Ad cho em hỏi tôi có thể dùng Sổ sức khỏe điện tử thay sổ khám giấy không với?",
+                "Dạ, tôi có thể dùng Sổ sức khỏe điện tử thay sổ khám giấy không ạ?",
+                "Bệnh viện cho hỏi tôi có thể dùng Sổ sức khỏe điện tử thay sổ khám giấy không?",
+                "Mình muốn biết tôi có thể dùng Sổ sức khỏe điện tử thay sổ khám giấy không.",
+                "Tôi có thể dùng Sổ sức khỏe điện tử thay sổ khám giấy không vậy?",
+                "Tôi có thể dùng Sổ sức khỏe điện tử thay sổ khám giấy không?",
+                "Cho em hỏi tôi có thể dùng Sổ sức khỏe điện tử thay sổ khám giấy không vậy ạ?",
+                "Cho mình hỏi tôi có thể dùng Sổ sức khỏe điện tử thay sổ khám giấy không ạ?",
+                "Không biết tôi có thể dùng Sổ sức khỏe điện tử thay sổ khám giấy không nhỉ?",
+                "Tôi có thể dùng Sổ sức khỏe điện tử thay sổ khám giấy không ạ?",
+                "Em muốn hỏi tôi có thể dùng Sổ sức khỏe điện tử thay sổ khám giấy không."
+              ]
+            },
+            {
+              "id": "sskdt_006",
+              "question": "Kết quả khám của tôi có tự động cập nhật vào Sổ sức khỏe điện tử không?",
+              "answer": "Có. Sau khi khám/điều trị, thông tin được bác sĩ và nhân viên y tế ghi nhận trên hệ thống của bệnh viện, sau đó liên thông lên Cổng tiếp nhận dữ liệu giám định BHYT và hiển thị lại trên Sổ sức khỏe điện tử VNeID của bạn để dùng cho các lần khám tiếp theo.",
+              "keywords": [
+                "bệnh viện",
+                "sổ sức khỏe điện tử",
+                "kết",
+                "quả",
+                "khám",
+                "động",
+                "cập",
+                "nhật"
+              ],
+              "alt_questions": [
+                "Em muốn hỏi kết quả khám của tôi có tự động cập nhật vào sổ sức khỏe điện tử VNeID không.",
+                "Kết quả khám của tôi có tự động cập nhật vào sổ sức khỏe điện tử VNeID không?",
+                "Bệnh viện cho hỏi kết quả khám của tôi có tự động cập nhật vào sổ sức khỏe điện tử VNeID không?",
+                "Cho em hỏi kết quả khám của tôi có tự động cập nhật vào sổ sức khỏe điện tử VNeID không vậy ạ?",
+                "Nhờ tư vấn giúp kết quả khám của tôi có tự động cập nhật vào sổ sức khỏe điện tử VNeID không.",
+                "Kết quả khám của tôi có tự động cập nhật vào sổ sức khỏe điện tử VNeID không vậy?",
+                "Kết quả khám của tôi có tự động cập nhật vào sổ sức khỏe điện tử VNeID không ạ?",
+                "Ad cho em hỏi kết quả khám của tôi có tự động cập nhật vào sổ sức khỏe điện tử VNeID không với?",
+                "Không biết kết quả khám của tôi có tự động cập nhật vào sổ sức khỏe điện tử VNeID không nhỉ?",
+                "Dạ, kết quả khám của tôi có tự động cập nhật vào sổ sức khỏe điện tử VNeID không ạ?",
+                "Xin chào, kết quả khám của tôi có tự động cập nhật vào sổ sức khỏe điện tử VNeID không ạ?"
+              ]
+            },
+            {
+              "id": "sskdt_007",
+              "question": "Thông tin sức khỏe của tôi trên VNeID có được bảo mật không?",
+              "answer": "Có. Thông tin sức khỏe cá nhân được bảo mật như các thông tin khác trên VNeID. Chỉ bác sĩ/nhân viên y tế trực tiếp khám chữa bệnh cho bạn mới được truy cập thông tin trong quá trình điều trị. Bộ Y tế là đơn vị kiểm soát dữ liệu Sổ sức khỏe điện tử; mọi việc chia sẻ dữ liệu phải được Bộ Y tế đồng ý. Người giám hộ/người đại diện hợp pháp có thể quản lý Sổ sức khỏe điện tử cho người phụ thuộc (trẻ em, người già, người khuyết tật...).",
+              "keywords": [
+                "sổ sức khỏe điện tử",
+                "thông",
+                "tin",
+                "sức",
+                "khỏe",
+                "trên",
+                "vneid",
+                "bảo"
+              ],
+              "alt_questions": [
+                "Xin chào, thông tin sức khỏe của tôi trên VNeID có được bảo mật không ạ?",
+                "Ad cho em hỏi thông tin sức khỏe của tôi trên VNeID có được bảo mật không với?",
+                "Mình muốn biết thông tin sức khỏe của tôi trên VNeID có được bảo mật không.",
+                "Không biết thông tin sức khỏe của tôi trên VNeID có được bảo mật không nhỉ?",
+                "Cho em hỏi thông tin sức khỏe của tôi trên VNeID có được bảo mật không vậy ạ?",
+                "Thông tin sức khỏe của tôi trên VNeID có được bảo mật không ạ?",
+                "Thông tin sức khỏe của tôi trên VNeID có được bảo mật không vậy?",
+                "Dạ, thông tin sức khỏe của tôi trên VNeID có được bảo mật không ạ?",
+                "Nhờ tư vấn giúp thông tin sức khỏe của tôi trên VNeID có được bảo mật không.",
+                "Em muốn hỏi thông tin sức khỏe của tôi trên VNeID có được bảo mật không.",
+                "Cho mình hỏi thông tin sức khỏe của tôi trên VNeID có được bảo mật không ạ?"
+              ]
+            },
+            {
+              "id": "sskdt_008",
+              "question": "Nên làm gì để bảo vệ thông tin cá nhân trên Sổ sức khỏe điện tử?",
+              "answer": "Bạn nên đăng xuất khỏi tài khoản VNeID trước khi đổi thiết bị hoặc cho người khác dùng chung điện thoại, để tránh lộ thông tin sức khỏe cá nhân.",
+              "keywords": [
+                "sổ sức khỏe điện tử",
+                "bảo",
+                "thông",
+                "tin",
+                "nhân",
+                "trên",
+                "sức",
+                "khỏe"
+              ],
+              "alt_questions": [
+                "Nên làm gì để bảo vệ thông tin cá nhân trên sổ sức khỏe điện tử VNeID ạ?",
+                "Mình muốn biết nên làm gì để bảo vệ thông tin cá nhân trên sổ sức khỏe điện tử VNeID.",
+                "Có ai biết nên làm gì để bảo vệ thông tin cá nhân trên sổ sức khỏe điện tử VNeID không?",
+                "Em muốn hỏi nên làm gì để bảo vệ thông tin cá nhân trên sổ sức khỏe điện tử VNeID.",
+                "Nhờ tư vấn giúp nên làm gì để bảo vệ thông tin cá nhân trên sổ sức khỏe điện tử VNeID.",
+                "Cho mình hỏi nên làm gì để bảo vệ thông tin cá nhân trên sổ sức khỏe điện tử VNeID ạ?",
+                "Dạ, nên làm gì để bảo vệ thông tin cá nhân trên sổ sức khỏe điện tử VNeID ạ?",
+                "Xin chào, nên làm gì để bảo vệ thông tin cá nhân trên sổ sức khỏe điện tử VNeID ạ?",
+                "Nên làm gì để bảo vệ thông tin cá nhân trên sổ sức khỏe điện tử VNeID?",
+                "Bệnh viện cho hỏi nên làm gì để bảo vệ thông tin cá nhân trên sổ sức khỏe điện tử VNeID?",
+                "Cho tôi hỏi nên làm gì để bảo vệ thông tin cá nhân trên sổ sức khỏe điện tử VNeID không ạ?"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

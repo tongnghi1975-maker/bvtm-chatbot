@@ -1,0 +1,130 @@
+{
+  "version": "1.0",
+  "synonym_groups": [
+    {
+      "concept": "Bảo hiểm y tế",
+      "terms": [
+        "BHYT",
+        "bảo hiểm",
+        "thẻ BH",
+        "bảo hiểm y tế",
+        "thẻ bảo hiểm y tế"
+      ],
+      "source_note": "Ví dụ do Nghi cung cấp trong yêu cầu - thuộc phạm vi module BHYT đã xây trước đó, không thuộc bộ tài liệu Truyền thông sức khỏe tim mạch."
+    },
+    {
+      "concept": "Tăng huyết áp",
+      "terms": [
+        "tăng huyết áp",
+        "cao huyết áp",
+        "huyết áp cao",
+        "THA"
+      ],
+      "source_note": "Cac_bien_chung_tang_huyet_ap_va_cach_phong_ngua.pdf; Che_do_an_DASH_cho_nguoi_tang_huyet_ap.pdf"
+    },
+    {
+      "concept": "Suy tim",
+      "terms": [
+        "suy tim"
+      ],
+      "source_note": "01_Suy_tim_la_gi.pdf (tài liệu không đưa ra từ đồng nghĩa khác cho 'suy tim')."
+    },
+    {
+      "concept": "Nhồi máu cơ tim",
+      "terms": [
+        "nhồi máu cơ tim",
+        "đau tim",
+        "cơn nhồi máu cơ tim"
+      ],
+      "source_note": "02_Nhoi_mau_co_tim.pdf, N10_02_Nhan_biet_nhoi_mau_co_tim.pdf. Lưu ý: 'đau tim' là cách gọi dân gian phổ biến, KHÔNG xuất hiện nguyên văn trong tài liệu - thêm vào để hỗ trợ tìm kiếm, không phải trích dẫn từ tài liệu."
+    },
+    {
+      "concept": "Đặt stent",
+      "terms": [
+        "đặt stent",
+        "stent",
+        "đặt giá đỡ mạch vành"
+      ],
+      "source_note": "03_Dat_Stent_la_gi.pdf. Lưu ý: 'đặt giá đỡ mạch vành' là cách diễn giải hỗ trợ tìm kiếm, không phải nguyên văn tài liệu."
+    },
+    {
+      "concept": "Đột quỵ",
+      "terms": [
+        "đột quỵ",
+        "tai biến",
+        "tai biến mạch máu não"
+      ],
+      "source_note": "N10_01_Nhan_biet_dot_quy.pdf dùng 'đột quỵ'; 'tai biến' và 'tai biến mạch máu não' là cách gọi dân gian phổ biến, thêm để hỗ trợ tìm kiếm."
+    },
+    {
+      "concept": "Rung nhĩ",
+      "terms": [
+        "rung nhĩ"
+      ],
+      "source_note": "N5_02_Rung_nhi.pdf (tài liệu không đưa ra từ đồng nghĩa khác)."
+    },
+    {
+      "concept": "Máy tạo nhịp tim",
+      "terms": [
+        "máy tạo nhịp tim",
+        "máy tạo nhịp"
+      ],
+      "source_note": "N5_03_May_tao_nhip_tim.pdf"
+    },
+    {
+      "concept": "Van tim",
+      "terms": [
+        "van tim",
+        "hẹp van tim",
+        "hở van tim",
+        "thay van tim"
+      ],
+      "source_note": "N6_01, N6_02, N6_03 - đây là các khái niệm liên quan nhưng KHÁC NHAU (hẹp/hở/thay van là 3 chủ đề riêng), gộp nhóm chỉ để hỗ trợ tìm kiếm chung, không có nghĩa là đồng nhất về nội dung y khoa."
+    },
+    {
+      "concept": "Tim bẩm sinh",
+      "terms": [
+        "tim bẩm sinh",
+        "bệnh tim bẩm sinh",
+        "dị tật tim"
+      ],
+      "source_note": "N7_01_Tim_bam_sinh_tre_em.pdf dùng 'tim bẩm sinh' và 'bất thường cấu trúc tim'; 'dị tật tim' là cách gọi phổ biến thêm để hỗ trợ tìm kiếm."
+    },
+    {
+      "concept": "Hồi sức tim phổi",
+      "terms": [
+        "CPR",
+        "hồi sức tim phổi",
+        "ép tim",
+        "sơ cứu ngừng tim"
+      ],
+      "source_note": "N10_03_CPR_co_ban.pdf"
+    },
+    {
+      "concept": "Chế độ ăn DASH",
+      "terms": [
+        "DASH",
+        "chế độ ăn DASH",
+        "ăn theo DASH"
+      ],
+      "source_note": "Che_do_an_DASH_cho_nguoi_tang_huyet_ap.pdf"
+    },
+    {
+      "concept": "Quy tắc FAST (nhận biết đột quỵ)",
+      "terms": [
+        "FAST",
+        "quy tắc FAST"
+      ],
+      "source_note": "N10_01_Nhan_biet_dot_quy.pdf"
+    },
+    {
+      "concept": "Ngoại tâm thu",
+      "terms": [
+        "ngoại tâm thu",
+        "nhịp tim đến sớm",
+        "hồi hộp"
+      ],
+      "source_note": "N5_01_Ngoai_tam_thu.pdf dùng 'ngoại tâm thu' và 'nhịp tim đến sớm hơn bình thường'; 'hồi hộp' là cách diễn đạt phổ biến gần nghĩa, thêm hỗ trợ tìm kiếm."
+    }
+  ]
+}

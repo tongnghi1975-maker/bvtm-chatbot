@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.env
+
+# Node
+node_modules/
+.next/
+.npm/
+
+# Database
+database/
+*.db
+
+# Models cache
+models/
+embeddings/
+.cache/
+
+# Logs
+logs/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+*.tar
+
+# Sensitive documents (optional - uncomment to exclude)
+# documents/
+# database/
+
+# Claude Code
+.claude/

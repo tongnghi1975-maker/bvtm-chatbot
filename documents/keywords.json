@@ -1,0 +1,3002 @@
+{
+  "version": "1.0",
+  "total_unique_keywords": 608,
+  "note": "Đây là inverted index (từ khóa -> danh sách FAQ id chứa từ khóa đó), dùng để tra cứu nhanh. Danh sách keyword đầy đủ của từng FAQ cũng có sẵn trong faq.json (field 'keywords').",
+  "index": {
+    "tăng huyết áp": [
+      "TT-THA-01",
+      "TT-THA-02",
+      "TT-THA-03",
+      "TT-THA-04",
+      "TT-THA-05",
+      "TT-THA-06",
+      "TT-THA-07",
+      "TT-THA-08",
+      "TT-THA-09",
+      "TT-THA-10",
+      "TT-DASH-02",
+      "TT-DASH-03",
+      "TT-ST-03",
+      "TT-ST-14",
+      "TT-KKT-04"
+    ],
+    "điều trị": [
+      "TT-THA-01",
+      "TT-THA-10",
+      "TT-DASH-08",
+      "TT-ST-02",
+      "TT-ST-04",
+      "TT-ST-05",
+      "TT-ST-09",
+      "TT-ST-13",
+      "TT-TMCT-04",
+      "TT-TMCT-05",
+      "TT-RN-02",
+      "TT-RN-03",
+      "TT-RN-04",
+      "TT-RN-05",
+      "TT-HEV-04",
+      "TT-HOV-02",
+      "TT-HOV-03",
+      "TT-HOV-05",
+      "TT-STV-04",
+      "TT-STV-05",
+      "TT-TBS-02",
+      "TT-TBS-03",
+      "TT-TBS-04",
+      "TT-TDPT-05",
+      "TT-TDPT-06",
+      "TT-TDPT-07",
+      "TT-TTD-02"
+    ],
+    "kéo dài": [
+      "TT-THA-01",
+      "TT-THA-02",
+      "TT-THA-04",
+      "TT-THA-05",
+      "TT-NMCT-02",
+      "TT-NMCT-06",
+      "TT-NMCT-08",
+      "TT-NMCT-09",
+      "TT-KKT-01",
+      "TT-KKT-02"
+    ],
+    "nguy hiểm": [
+      "TT-THA-01",
+      "TT-THA-07",
+      "TT-ST-02",
+      "TT-ST-11",
+      "TT-TMCT-04",
+      "TT-NMCT-03",
+      "TT-NMCT-06",
+      "TT-NMCT-08",
+      "TT-STENT-04",
+      "TT-STENT-07",
+      "TT-NTT-02",
+      "TT-NTT-03",
+      "TT-RN-02",
+      "TT-KKT-02",
+      "TT-KKT-05",
+      "TT-HEV-03",
+      "TT-HOV-04",
+      "TT-STV-02",
+      "TT-TTD-07",
+      "TT-DQ-03",
+      "TT-DQ-04"
+    ],
+    "ảnh hưởng": [
+      "TT-THA-01",
+      "TT-THA-02",
+      "TT-THA-03",
+      "TT-THA-04",
+      "TT-THA-05",
+      "TT-THA-06",
+      "TT-DHA-07",
+      "TT-TMCT-07",
+      "TT-TMCT-09",
+      "TT-CDA-02",
+      "TT-CDA-04"
+    ],
+    "kiểm soát": [
+      "TT-THA-01",
+      "TT-THA-08",
+      "TT-ST-04",
+      "TT-ST-05",
+      "TT-ST-07",
+      "TT-ST-08",
+      "TT-TMCT-06",
+      "TT-TMCT-09",
+      "TT-TMCT-10",
+      "TT-RN-04",
+      "TT-CDA-04"
+    ],
+    "tổn thương": [
+      "TT-THA-01",
+      "TT-THA-03"
+    ],
+    "quan trọng": [
+      "TT-THA-01",
+      "TT-STENT-03",
+      "TT-TTD-05",
+      "TT-DQ-05",
+      "TT-DQ-06"
+    ],
+    "ngày": [
+      "TT-THA-01",
+      "TT-DASH-03",
+      "TT-DHA-05",
+      "TT-KKT-02",
+      "TT-CDA-01"
+    ],
+    "nhiều": [
+      "TT-THA-01",
+      "TT-NMCT-09",
+      "TT-KKT-01",
+      "TT-KKT-04",
+      "TT-TTD-03",
+      "TT-TTD-07"
+    ],
+    "thận": [
+      "TT-THA-01"
+    ],
+    "cao": [
+      "TT-THA-01",
+      "TT-THA-02",
+      "TT-THA-07",
+      "TT-THA-10",
+      "TT-ST-14",
+      "TT-TMCT-09"
+    ],
+    "tốt": [
+      "TT-THA-01",
+      "TT-DHA-04",
+      "TT-ST-07",
+      "TT-CDA-02",
+      "TT-CDA-03",
+      "TT-CDA-04",
+      "TT-CDA-05",
+      "TT-CDA-06",
+      "TT-CDA-08"
+    ],
+    "máu": [
+      "TT-THA-01",
+      "TT-ST-01"
+    ],
+    "não": [
+      "TT-THA-01"
+    ],
+    "mắt": [
+      "TT-THA-01"
+    ],
+    "nhồi máu cơ tim": [
+      "TT-THA-02",
+      "TT-NMCT-01",
+      "TT-NMCT-02",
+      "TT-NMCT-03",
+      "TT-NMCT-04",
+      "TT-NMCT-05",
+      "TT-NMCT-06",
+      "TT-NMCT-07",
+      "TT-NMCT-08",
+      "TT-NMCT-09"
+    ],
+    "suy tim": [
+      "TT-THA-02",
+      "TT-DASH-07",
+      "TT-ST-01",
+      "TT-ST-02",
+      "TT-ST-03",
+      "TT-ST-04",
+      "TT-ST-05",
+      "TT-ST-06",
+      "TT-ST-07",
+      "TT-ST-08",
+      "TT-ST-09",
+      "TT-ST-10",
+      "TT-ST-11",
+      "TT-ST-12",
+      "TT-ST-13",
+      "TT-ST-14",
+      "TT-TDPT-01",
+      "TT-TDPT-03"
+    ],
+    "gây phì": [
+      "TT-THA-02"
+    ],
+    "đại thất": [
+      "TT-THA-02"
+    ],
+    "trái": [
+      "TT-THA-02"
+    ],
+    "vành": [
+      "TT-THA-02",
+      "TT-ST-03",
+      "TT-ST-14",
+      "TT-STENT-09"
+    ],
+    "đột quỵ": [
+      "TT-THA-03",
+      "TT-RN-01",
+      "TT-RN-02",
+      "TT-RN-03",
+      "TT-RN-05",
+      "TT-DQ-01",
+      "TT-DQ-02",
+      "TT-DQ-03",
+      "TT-DQ-04",
+      "TT-DQ-05",
+      "TT-DQ-06",
+      "TT-DQ-07"
+    ],
+    "não cao": [
+      "TT-THA-03"
+    ],
+    "sút trí": [
+      "TT-THA-03"
+    ],
+    "thiếu máu": [
+      "TT-THA-03"
+    ],
+    "nhận thức": [
+      "TT-THA-03"
+    ],
+    "xuất": [
+      "TT-THA-03",
+      "TT-DHA-06",
+      "TT-TTD-03",
+      "TT-DQ-03",
+      "TT-DQ-04"
+    ],
+    "gây": [
+      "TT-THA-03",
+      "TT-ST-02",
+      "TT-ST-03",
+      "TT-ST-05",
+      "TT-ST-14",
+      "TT-NMCT-08",
+      "TT-RN-03",
+      "TT-HEV-03"
+    ],
+    "tuệ": [
+      "TT-THA-03"
+    ],
+    "thận cao": [
+      "TT-THA-04"
+    ],
+    "gây suy": [
+      "TT-THA-04"
+    ],
+    "giảm chức": [
+      "TT-THA-04"
+    ],
+    "năng lọc": [
+      "TT-THA-04"
+    ],
+    "hại": [
+      "TT-THA-04",
+      "TT-TTD-07",
+      "TT-CDA-07"
+    ],
+    "mạn": [
+      "TT-THA-04"
+    ],
+    "mắt cao": [
+      "TT-THA-05"
+    ],
+    "gây tổn": [
+      "TT-THA-05"
+    ],
+    "thương võng": [
+      "TT-THA-05"
+    ],
+    "giảm thị": [
+      "TT-THA-05"
+    ],
+    "nặng": [
+      "TT-THA-05",
+      "TT-ST-02",
+      "TT-NTT-02",
+      "TT-HEV-03",
+      "TT-HOV-04",
+      "TT-TTD-07"
+    ],
+    "mạc": [
+      "TT-THA-05"
+    ],
+    "lực": [
+      "TT-THA-05"
+    ],
+    "dẫn": [
+      "TT-THA-05",
+      "TT-ST-03",
+      "TT-ST-09",
+      "TT-RN-03"
+    ],
+    "lòa": [
+      "TT-THA-05"
+    ],
+    "máu cao": [
+      "TT-THA-06"
+    ],
+    "gây phình": [
+      "TT-THA-06"
+    ],
+    "ngoại biên": [
+      "TT-THA-06"
+    ],
+    "chân": [
+      "TT-THA-06"
+    ],
+    "chủ": [
+      "TT-THA-06"
+    ],
+    "triệu chứng": [
+      "TT-THA-07",
+      "TT-DHA-05",
+      "TT-DHA-06",
+      "TT-ST-06",
+      "TT-ST-12",
+      "TT-TMCT-03",
+      "TT-TMCT-08",
+      "TT-NMCT-02",
+      "TT-STENT-07",
+      "TT-NTT-05",
+      "TT-KKT-01",
+      "TT-KKT-04",
+      "TT-HEV-02",
+      "TT-HEV-05",
+      "TT-TTD-06",
+      "TT-DQ-01",
+      "TT-DQ-07"
+    ],
+    "dấu hiệu": [
+      "TT-THA-07",
+      "TT-ST-02",
+      "TT-ST-10",
+      "TT-ST-11",
+      "TT-ST-12",
+      "TT-ST-13",
+      "TT-TMCT-03",
+      "TT-TMCT-08",
+      "TT-NMCT-02",
+      "TT-NMCT-04",
+      "TT-NMCT-06",
+      "TT-NMCT-08",
+      "TT-NMCT-09",
+      "TT-STENT-07",
+      "TT-KKT-01",
+      "TT-KKT-02",
+      "TT-KKT-03",
+      "TT-KKT-05",
+      "TT-HEV-02",
+      "TT-HEV-05",
+      "TT-STV-01",
+      "TT-STV-05",
+      "TT-TBS-04",
+      "TT-TDPT-01",
+      "TT-TDPT-03",
+      "TT-TTD-03",
+      "TT-DQ-01",
+      "TT-DQ-02",
+      "TT-DQ-03",
+      "TT-DQ-04",
+      "TT-DQ-05",
+      "TT-DQ-06",
+      "TT-DQ-07"
+    ],
+    "đau ngực": [
+      "TT-THA-07",
+      "TT-DHA-06",
+      "TT-ST-06",
+      "TT-ST-12",
+      "TT-TMCT-08",
+      "TT-NMCT-02",
+      "TT-NMCT-04",
+      "TT-NMCT-06",
+      "TT-NMCT-08",
+      "TT-NMCT-09",
+      "TT-STENT-02",
+      "TT-STENT-07",
+      "TT-NTT-02",
+      "TT-NTT-03",
+      "TT-NTT-05",
+      "TT-KKT-01",
+      "TT-HEV-02",
+      "TT-HEV-03",
+      "TT-HEV-05",
+      "TT-TTD-03",
+      "TT-TTD-07"
+    ],
+    "khó thở": [
+      "TT-THA-07",
+      "TT-DHA-06",
+      "TT-ST-02",
+      "TT-ST-06",
+      "TT-ST-12",
+      "TT-TMCT-03",
+      "TT-TMCT-04",
+      "TT-TMCT-08",
+      "TT-NMCT-02",
+      "TT-NMCT-06",
+      "TT-NMCT-08",
+      "TT-NTT-02",
+      "TT-NTT-03",
+      "TT-NTT-05",
+      "TT-KKT-01",
+      "TT-HEV-02",
+      "TT-HEV-03",
+      "TT-HEV-05",
+      "TT-TDPT-03",
+      "TT-TTD-03",
+      "TT-TTD-07"
+    ],
+    "nói khó": [
+      "TT-THA-07",
+      "TT-DHA-06",
+      "TT-DQ-01",
+      "TT-DQ-02",
+      "TT-DQ-04",
+      "TT-DQ-05",
+      "TT-DQ-07"
+    ],
+    "yếu liệt": [
+      "TT-THA-07",
+      "TT-DHA-06"
+    ],
+    "tay chân": [
+      "TT-THA-07"
+    ],
+    "méo miệng": [
+      "TT-THA-07"
+    ],
+    "dội kèm": [
+      "TT-THA-07"
+    ],
+    "ngay": [
+      "TT-THA-07",
+      "TT-DHA-06",
+      "TT-ST-06",
+      "TT-ST-10",
+      "TT-ST-11",
+      "TT-ST-12",
+      "TT-NMCT-03",
+      "TT-NMCT-04",
+      "TT-NMCT-05",
+      "TT-NMCT-06",
+      "TT-NMCT-09",
+      "TT-KKT-04",
+      "TT-STV-05",
+      "TT-TTD-07",
+      "TT-DQ-01",
+      "TT-DQ-03",
+      "TT-DQ-04",
+      "TT-DQ-06",
+      "TT-DQ-07",
+      "TT-CPR-02"
+    ],
+    "nhập": [
+      "TT-THA-07",
+      "TT-ST-06"
+    ],
+    "nhìn": [
+      "TT-THA-07",
+      "TT-DHA-06"
+    ],
+    "đầu": [
+      "TT-THA-07",
+      "TT-DHA-06",
+      "TT-TTD-02"
+    ],
+    "biến chứng": [
+      "TT-THA-08",
+      "TT-THA-09",
+      "TT-THA-10",
+      "TT-STENT-02",
+      "TT-STENT-04",
+      "TT-STV-05"
+    ],
+    "phòng ngừa": [
+      "TT-THA-08",
+      "TT-THA-09",
+      "TT-THA-10",
+      "TT-TMCT-06",
+      "TT-TMCT-07",
+      "TT-TMCT-09",
+      "TT-TMCT-10",
+      "TT-RN-03",
+      "TT-RN-04",
+      "TT-RN-05",
+      "TT-STV-02"
+    ],
+    "đo huyết áp": [
+      "TT-THA-08",
+      "TT-DHA-01",
+      "TT-DHA-02",
+      "TT-DHA-03",
+      "TT-DHA-04",
+      "TT-DHA-05",
+      "TT-DHA-06",
+      "TT-DHA-07"
+    ],
+    "tập thể dục": [
+      "TT-THA-08",
+      "TT-THA-09",
+      "TT-DASH-06",
+      "TT-ST-09",
+      "TT-TDPT-06",
+      "TT-TTD-01",
+      "TT-TTD-02",
+      "TT-TTD-03",
+      "TT-TTD-05",
+      "TT-TTD-06",
+      "TT-TTD-07",
+      "TT-TTD-08"
+    ],
+    "cân nặng": [
+      "TT-THA-08",
+      "TT-DASH-06",
+      "TT-ST-10",
+      "TT-ST-11",
+      "TT-ST-13",
+      "TT-TDPT-02",
+      "TT-CDA-04"
+    ],
+    "rau xanh": [
+      "TT-THA-08",
+      "TT-DASH-02",
+      "TT-ST-07",
+      "TT-CDA-03"
+    ],
+    "muối": [
+      "TT-THA-08",
+      "TT-DASH-03",
+      "TT-DASH-04",
+      "TT-ST-05",
+      "TT-ST-08",
+      "TT-CDA-01",
+      "TT-CDA-05",
+      "TT-CDA-06",
+      "TT-CDA-07",
+      "TT-CDA-08"
+    ],
+    "uống thuốc": [
+      "TT-THA-08",
+      "TT-THA-10",
+      "TT-DHA-04",
+      "TT-ST-13",
+      "TT-STENT-03",
+      "TT-STENT-09",
+      "TT-RN-05",
+      "TT-STV-01",
+      "TT-STV-03"
+    ],
+    "đúng chỉ": [
+      "TT-THA-08",
+      "TT-STENT-09",
+      "TT-STV-01"
+    ],
+    "muối ngày": [
+      "TT-THA-08"
+    ],
+    "hạn chế": [
+      "TT-THA-08",
+      "TT-DASH-03",
+      "TT-ST-05",
+      "TT-ST-08",
+      "TT-STENT-02",
+      "TT-CDA-01",
+      "TT-CDA-02",
+      "TT-CDA-06"
+    ],
+    "chất béo": [
+      "TT-THA-08",
+      "TT-DASH-01"
+    ],
+    "bão hòa": [
+      "TT-THA-08",
+      "TT-DASH-01"
+    ],
+    "nhất 150": [
+      "TT-THA-08",
+      "TT-THA-09",
+      "TT-DASH-06"
+    ],
+    "phút tuần": [
+      "TT-THA-08",
+      "TT-DASH-06"
+    ],
+    "rượu bia": [
+      "TT-THA-08",
+      "TT-DASH-03",
+      "TT-ST-07",
+      "TT-ST-08"
+    ],
+    "duy trì": [
+      "TT-THA-08",
+      "TT-DASH-06",
+      "TT-STENT-09",
+      "TT-CDA-04"
+    ],
+    "cách": [
+      "TT-THA-08",
+      "TT-THA-09",
+      "TT-ST-05",
+      "TT-TMCT-05",
+      "TT-RN-04",
+      "TT-HEV-04",
+      "TT-HOV-03"
+    ],
+    "nhạt": [
+      "TT-THA-08",
+      "TT-ST-07",
+      "TT-ST-13",
+      "TT-STENT-05",
+      "TT-STENT-09"
+    ],
+    "dưới": [
+      "TT-THA-08",
+      "TT-CDA-01"
+    ],
+    "đường": [
+      "TT-THA-08",
+      "TT-DASH-01",
+      "TT-TMCT-06",
+      "TT-KKT-04"
+    ],
+    "phút cao": [
+      "TT-THA-09"
+    ],
+    "mỗi tuần": [
+      "TT-THA-09"
+    ],
+    "đúng": [
+      "TT-THA-09",
+      "TT-THA-10",
+      "TT-STV-03",
+      "TT-CPR-03"
+    ],
+    "phần": [
+      "TT-THA-09",
+      "TT-ST-09",
+      "TT-TDPT-02",
+      "TT-TDPT-05",
+      "TT-TDPT-06"
+    ],
+    "bác sĩ": [
+      "TT-THA-10",
+      "TT-DASH-06",
+      "TT-DASH-07",
+      "TT-DASH-08",
+      "TT-DHA-06",
+      "TT-ST-02",
+      "TT-ST-04",
+      "TT-ST-07",
+      "TT-ST-08",
+      "TT-ST-09",
+      "TT-TMCT-04",
+      "TT-TMCT-08",
+      "TT-NMCT-06",
+      "TT-STENT-03",
+      "TT-STENT-04",
+      "TT-STENT-08",
+      "TT-NTT-04",
+      "TT-NTT-05",
+      "TT-RN-04",
+      "TT-RN-05",
+      "TT-MTN-02",
+      "TT-MTN-04",
+      "TT-MTN-05",
+      "TT-KKT-05",
+      "TT-HEV-03",
+      "TT-HEV-04",
+      "TT-HOV-02",
+      "TT-HOV-03",
+      "TT-HOV-04",
+      "TT-HOV-05",
+      "TT-STV-03",
+      "TT-STV-04",
+      "TT-STV-05",
+      "TT-TBS-03",
+      "TT-TDPT-05",
+      "TT-TDPT-06",
+      "TT-TDPT-07",
+      "TT-TTD-01",
+      "TT-TTD-02",
+      "TT-TTD-04",
+      "TT-TTD-08"
+    ],
+    "suốt đời": [
+      "TT-THA-10",
+      "TT-STV-03"
+    ],
+    "tài liệu": [
+      "TT-THA-10",
+      "TT-ST-04",
+      "TT-TMCT-10",
+      "TT-NMCT-05",
+      "TT-NMCT-08",
+      "TT-STENT-04",
+      "TT-STENT-08",
+      "TT-STENT-09",
+      "TT-STENT-10",
+      "TT-RN-03",
+      "TT-RN-05",
+      "TT-HEV-05",
+      "TT-STV-02",
+      "TT-STV-05",
+      "TT-TBS-03",
+      "TT-TBS-04",
+      "TT-TDPT-03",
+      "TT-TDPT-05",
+      "TT-TDPT-06",
+      "TT-TDPT-07",
+      "TT-TTD-07",
+      "TT-CPR-02",
+      "TT-CPR-04",
+      "TT-CPR-05"
+    ],
+    "nhấn mạnh": [
+      "TT-THA-10",
+      "TT-STENT-04",
+      "TT-TBS-04"
+    ],
+    "việc ngừng": [
+      "TT-THA-10"
+    ],
+    "hướng dẫn": [
+      "TT-THA-10",
+      "TT-ST-07",
+      "TT-ST-08",
+      "TT-ST-13",
+      "TT-MTN-04",
+      "TT-TTD-01",
+      "TT-TTD-02",
+      "TT-TTD-08",
+      "TT-CPR-01",
+      "TT-CPR-04",
+      "TT-CPR-05"
+    ],
+    "thấy": [
+      "TT-THA-10",
+      "TT-DHA-06",
+      "TT-ST-12",
+      "TT-RN-03",
+      "TT-TTD-03"
+    ],
+    "theo": [
+      "TT-THA-10",
+      "TT-DASH-01",
+      "TT-DASH-02",
+      "TT-DASH-03",
+      "TT-DASH-05",
+      "TT-DASH-06",
+      "TT-DASH-07",
+      "TT-DASH-08",
+      "TT-DHA-06",
+      "TT-ST-05",
+      "TT-ST-07",
+      "TT-ST-08",
+      "TT-TMCT-10",
+      "TT-STENT-03",
+      "TT-STENT-04",
+      "TT-STENT-08",
+      "TT-NTT-03",
+      "TT-RN-03",
+      "TT-RN-04",
+      "TT-RN-05",
+      "TT-MTN-04",
+      "TT-STV-03",
+      "TT-TTD-01",
+      "TT-TTD-02",
+      "TT-DQ-07",
+      "TT-CPR-01",
+      "TT-CPR-04",
+      "TT-CPR-05"
+    ],
+    "chỉ": [
+      "TT-THA-10",
+      "TT-DASH-06",
+      "TT-DASH-08",
+      "TT-ST-05",
+      "TT-ST-13",
+      "TT-STENT-03",
+      "TT-STENT-04",
+      "TT-RN-03",
+      "TT-RN-04",
+      "TT-RN-05",
+      "TT-HOV-02",
+      "TT-HOV-03",
+      "TT-STV-03",
+      "TT-STV-04"
+    ],
+    "hay": [
+      "TT-THA-10",
+      "TT-DHA-04",
+      "TT-HEV-04"
+    ],
+    "đổi": [
+      "TT-THA-10"
+    ],
+    "chế độ ăn": [
+      "TT-DASH-01",
+      "TT-DASH-07",
+      "TT-DASH-08",
+      "TT-ST-07",
+      "TT-ST-13",
+      "TT-TDPT-07",
+      "TT-CDA-04"
+    ],
+    "dash": [
+      "TT-DASH-01",
+      "TT-DASH-02",
+      "TT-DASH-03",
+      "TT-DASH-04",
+      "TT-DASH-05",
+      "TT-DASH-06",
+      "TT-DASH-07",
+      "TT-DASH-08"
+    ],
+    "thực phẩm": [
+      "TT-DASH-01",
+      "TT-DASH-02",
+      "TT-DASH-03",
+      "TT-ST-07",
+      "TT-ST-08",
+      "TT-CDA-01",
+      "TT-CDA-05",
+      "TT-CDA-06",
+      "TT-CDA-07",
+      "TT-CDA-08"
+    ],
+    "huyết áp": [
+      "TT-DASH-01",
+      "TT-DASH-08",
+      "TT-ST-05",
+      "TT-TMCT-06"
+    ],
+    "kiểu dash": [
+      "TT-DASH-01"
+    ],
+    "dietary approaches": [
+      "TT-DASH-01"
+    ],
+    "stop hypertension": [
+      "TT-DASH-01"
+    ],
+    "trợ kiểm": [
+      "TT-DASH-01",
+      "TT-DASH-08"
+    ],
+    "bằng cách": [
+      "TT-DASH-01",
+      "TT-TMCT-06"
+    ],
+    "giàu kali": [
+      "TT-DASH-01"
+    ],
+    "đồng thời": [
+      "TT-DASH-01"
+    ],
+    "giảm natri": [
+      "TT-DASH-01"
+    ],
+    "soát": [
+      "TT-DASH-01",
+      "TT-DASH-08"
+    ],
+    "tăng": [
+      "TT-DASH-01",
+      "TT-ST-07",
+      "TT-RN-02"
+    ],
+    "canxi": [
+      "TT-DASH-01"
+    ],
+    "magie": [
+      "TT-DASH-01"
+    ],
+    "sung": [
+      "TT-DASH-01"
+    ],
+    "dash chế": [
+      "TT-DASH-02"
+    ],
+    "chọn món": [
+      "TT-DASH-02"
+    ],
+    "trái cây": [
+      "TT-DASH-02",
+      "TT-ST-07",
+      "TT-CDA-03",
+      "TT-CDA-05",
+      "TT-CDA-08"
+    ],
+    "mỗi ngày": [
+      "TT-DASH-02",
+      "TT-DASH-04",
+      "TT-ST-10",
+      "TT-ST-13",
+      "TT-CDA-03"
+    ],
+    "ngũ cốc": [
+      "TT-DASH-02",
+      "TT-CDA-05",
+      "TT-CDA-08"
+    ],
+    "nguyên hạt": [
+      "TT-DASH-02",
+      "TT-CDA-05"
+    ],
+    "thịt gia": [
+      "TT-DASH-02"
+    ],
+    "lượng": [
+      "TT-DASH-02"
+    ],
+    "cầm": [
+      "TT-DASH-02"
+    ],
+    "đậu": [
+      "TT-DASH-02",
+      "TT-CDA-05",
+      "TT-CDA-08"
+    ],
+    "sữa": [
+      "TT-DASH-02"
+    ],
+    "béo": [
+      "TT-DASH-02",
+      "TT-DASH-05"
+    ],
+    "dầu": [
+      "TT-DASH-02"
+    ],
+    "vật": [
+      "TT-DASH-02",
+      "TT-CDA-06"
+    ],
+    "khoảng dưới": [
+      "TT-DASH-03",
+      "TT-DASH-04"
+    ],
+    "biến sẵn": [
+      "TT-DASH-03",
+      "TT-ST-07",
+      "TT-ST-08",
+      "TT-CDA-01",
+      "TT-CDA-06"
+    ],
+    "nội tạng": [
+      "TT-DASH-03",
+      "TT-CDA-02",
+      "TT-CDA-06"
+    ],
+    "nước ngọt": [
+      "TT-DASH-03"
+    ],
+    "bánh kẹo": [
+      "TT-DASH-03"
+    ],
+    "nhiều đường": [
+      "TT-DASH-03"
+    ],
+    "tránh": [
+      "TT-DASH-03",
+      "TT-ST-08",
+      "TT-TMCT-06",
+      "TT-STENT-04",
+      "TT-MTN-03",
+      "TT-CDA-01",
+      "TT-CDA-06"
+    ],
+    "natri": [
+      "TT-DASH-03",
+      "TT-DASH-04"
+    ],
+    "liền": [
+      "TT-DASH-03",
+      "TT-CDA-07"
+    ],
+    "thịt": [
+      "TT-DASH-03"
+    ],
+    "món": [
+      "TT-DASH-03",
+      "TT-DASH-05",
+      "TT-ST-07",
+      "TT-CDA-05",
+      "TT-CDA-06"
+    ],
+    "hộp": [
+      "TT-DASH-03",
+      "TT-CDA-07"
+    ],
+    "theo chế": [
+      "TT-DASH-04"
+    ],
+    "lượng muối": [
+      "TT-DASH-04"
+    ],
+    "tương đương": [
+      "TT-DASH-04"
+    ],
+    "phép": [
+      "TT-DASH-04",
+      "TT-TTD-04",
+      "TT-TTD-08"
+    ],
+    "tối": [
+      "TT-DASH-04",
+      "TT-DASH-05",
+      "TT-DHA-04"
+    ],
+    "đơn mẫu": [
+      "TT-DASH-05"
+    ],
+    "ngày gợi": [
+      "TT-DASH-05"
+    ],
+    "bữa sáng": [
+      "TT-DASH-05"
+    ],
+    "trưa cơm": [
+      "TT-DASH-05"
+    ],
+    "gạo lứt": [
+      "TT-DASH-05"
+    ],
+    "rau luộc": [
+      "TT-DASH-05"
+    ],
+    "quả táo": [
+      "TT-DASH-05"
+    ],
+    "sữa chua": [
+      "TT-DASH-05"
+    ],
+    "chuối": [
+      "TT-DASH-05"
+    ],
+    "canh": [
+      "TT-DASH-05"
+    ],
+    "nướng": [
+      "TT-DASH-05"
+    ],
+    "salad": [
+      "TT-DASH-05"
+    ],
+    "chế": [
+      "TT-DASH-05",
+      "TT-DASH-06"
+    ],
+    "yến": [
+      "TT-DASH-05"
+    ],
+    "hấp": [
+      "TT-DASH-05"
+    ],
+    "phụ": [
+      "TT-DASH-05"
+    ],
+    "cam": [
+      "TT-DASH-05"
+    ],
+    "dash hiệu": [
+      "TT-DASH-06"
+    ],
+    "quả hơn": [
+      "TT-DASH-06"
+    ],
+    "hút thuốc": [
+      "TT-DASH-06",
+      "TT-DHA-01",
+      "TT-TMCT-07",
+      "TT-STENT-05",
+      "TT-STENT-10",
+      "TT-KKT-04"
+    ],
+    "ngoài": [
+      "TT-DASH-06"
+    ],
+    "uống": [
+      "TT-DASH-06",
+      "TT-DHA-01",
+      "TT-ST-07",
+      "TT-ST-08",
+      "TT-STENT-05",
+      "TT-TDPT-07"
+    ],
+    "thêm": [
+      "TT-DASH-06",
+      "TT-DHA-03",
+      "TT-ST-12",
+      "TT-STENT-08"
+    ],
+    "giấc": [
+      "TT-DASH-06"
+    ],
+    "kết": [
+      "TT-DASH-06"
+    ],
+    "ngủ": [
+      "TT-DASH-06",
+      "TT-DHA-04"
+    ],
+    "dụng dash": [
+      "TT-DASH-07"
+    ],
+    "thận mạn": [
+      "TT-DASH-07"
+    ],
+    "đặc biệt": [
+      "TT-DASH-07",
+      "TT-NTT-05",
+      "TT-TDPT-01",
+      "TT-TTD-08"
+    ],
+    "tham khảo": [
+      "TT-DASH-07"
+    ],
+    "chuyên gia": [
+      "TT-DASH-07",
+      "TT-TDPT-07"
+    ],
+    "dinh dưỡng": [
+      "TT-DASH-07",
+      "TT-DASH-08",
+      "TT-TDPT-04",
+      "TT-TDPT-07"
+    ],
+    "thay đổi": [
+      "TT-DASH-07",
+      "TT-ST-04",
+      "TT-TMCT-05"
+    ],
+    "khẩu phần": [
+      "TT-DASH-07"
+    ],
+    "kiến": [
+      "TT-DASH-07",
+      "TT-TDPT-05"
+    ],
+    "phù": [
+      "TT-DASH-07",
+      "TT-ST-05",
+      "TT-ST-07",
+      "TT-ST-13",
+      "TT-STENT-05",
+      "TT-STENT-09",
+      "TT-HOV-05",
+      "TT-TDPT-03",
+      "TT-TDPT-04",
+      "TT-TDPT-06",
+      "TT-TTD-08",
+      "TT-CDA-03"
+    ],
+    "thay thuốc": [
+      "TT-DASH-08"
+    ],
+    "biện pháp": [
+      "TT-DASH-08",
+      "TT-TMCT-07",
+      "TT-TMCT-09",
+      "TT-TMCT-10",
+      "TT-CPR-02"
+    ],
+    "ngừng": [
+      "TT-DASH-08",
+      "TT-TMCT-07",
+      "TT-STENT-03",
+      "TT-TTD-07"
+    ],
+    "vẫn": [
+      "TT-DASH-08",
+      "TT-STENT-09"
+    ],
+    "bàng quang": [
+      "TT-DHA-01"
+    ],
+    "nghỉ yên": [
+      "TT-DHA-01"
+    ],
+    "môi trường": [
+      "TT-DHA-01"
+    ],
+    "chuẩn": [
+      "TT-DHA-01"
+    ],
+    "gắng": [
+      "TT-DHA-01",
+      "TT-TMCT-03",
+      "TT-TMCT-04",
+      "TT-TMCT-08",
+      "TT-TTD-06",
+      "TT-TTD-07"
+    ],
+    "khoảng": [
+      "TT-DHA-01",
+      "TT-DHA-02",
+      "TT-DHA-03",
+      "TT-TTD-04"
+    ],
+    "phút": [
+      "TT-DHA-01",
+      "TT-DHA-03",
+      "TT-TTD-05"
+    ],
+    "tiểu": [
+      "TT-DHA-01"
+    ],
+    "tĩnh": [
+      "TT-DHA-01"
+    ],
+    "nhà": [
+      "TT-DHA-01",
+      "TT-DHA-05",
+      "TT-ST-13",
+      "TT-TMCT-08"
+    ],
+    "phê": [
+      "TT-DHA-01"
+    ],
+    "vận": [
+      "TT-DHA-01",
+      "TT-ST-09",
+      "TT-TMCT-08",
+      "TT-TDPT-04",
+      "TT-TDPT-06",
+      "TT-CDA-04"
+    ],
+    "đầy": [
+      "TT-DHA-01",
+      "TT-TDPT-04",
+      "TT-TDPT-05"
+    ],
+    "đúng cách": [
+      "TT-DHA-02",
+      "TT-STV-02",
+      "TT-TTD-04"
+    ],
+    "nhà ngồi": [
+      "TT-DHA-02"
+    ],
+    "tựa lưng": [
+      "TT-DHA-02"
+    ],
+    "vào ghế": [
+      "TT-DHA-02"
+    ],
+    "hai chân": [
+      "TT-DHA-02"
+    ],
+    "bắt chéo": [
+      "TT-DHA-02"
+    ],
+    "cánh tay": [
+      "TT-DHA-02"
+    ],
+    "mặt bàn": [
+      "TT-DHA-02"
+    ],
+    "ngang mức": [
+      "TT-DHA-02"
+    ],
+    "quấn vòng": [
+      "TT-DHA-02"
+    ],
+    "kích thước": [
+      "TT-DHA-02"
+    ],
+    "mép dưới": [
+      "TT-DHA-02"
+    ],
+    "khuỷu": [
+      "TT-DHA-02"
+    ],
+    "sàn": [
+      "TT-DHA-02"
+    ],
+    "bít": [
+      "TT-DHA-02"
+    ],
+    "mỗi lần": [
+      "TT-DHA-03"
+    ],
+    "cách nhau": [
+      "TT-DHA-03"
+    ],
+    "nói chuyện": [
+      "TT-DHA-03",
+      "TT-DHA-07"
+    ],
+    "hai kết": [
+      "TT-DHA-03"
+    ],
+    "quả chênh": [
+      "TT-DHA-03"
+    ],
+    "lệch nhiều": [
+      "TT-DHA-03"
+    ],
+    "ghi nhận": [
+      "TT-DHA-03"
+    ],
+    "trung bình": [
+      "TT-DHA-03"
+    ],
+    "lượt": [
+      "TT-DHA-03"
+    ],
+    "nhất": [
+      "TT-DHA-03"
+    ],
+    "mấy": [
+      "TT-DHA-03"
+    ],
+    "lại": [
+      "TT-DHA-03",
+      "TT-STENT-06",
+      "TT-STENT-07",
+      "TT-STENT-10",
+      "TT-STV-04",
+      "TT-DQ-07"
+    ],
+    "thứ": [
+      "TT-DHA-03"
+    ],
+    "gần": [
+      "TT-DHA-03"
+    ],
+    "theo dõi": [
+      "TT-DHA-04",
+      "TT-DHA-05",
+      "TT-ST-02",
+      "TT-ST-04",
+      "TT-ST-10",
+      "TT-ST-13",
+      "TT-TMCT-04",
+      "TT-STENT-07",
+      "TT-RN-02",
+      "TT-HEV-04",
+      "TT-HOV-02",
+      "TT-HOV-03",
+      "TT-HOV-04",
+      "TT-HOV-05",
+      "TT-STV-01",
+      "TT-STV-05",
+      "TT-TDPT-01",
+      "TT-TDPT-02",
+      "TT-TDPT-03",
+      "TT-TDPT-04",
+      "TT-TTD-06"
+    ],
+    "vào thời": [
+      "TT-DHA-04"
+    ],
+    "chuẩn nhất": [
+      "TT-DHA-04"
+    ],
+    "ngày đầu": [
+      "TT-DHA-04"
+    ],
+    "buổi sáng": [
+      "TT-DHA-04",
+      "TT-ST-13"
+    ],
+    "điểm": [
+      "TT-DHA-04"
+    ],
+    "khung": [
+      "TT-DHA-04"
+    ],
+    "tiện": [
+      "TT-DHA-04"
+    ],
+    "sánh": [
+      "TT-DHA-04",
+      "TT-NMCT-07"
+    ],
+    "sau": [
+      "TT-DHA-04",
+      "TT-ST-10",
+      "TT-ST-13",
+      "TT-STENT-03",
+      "TT-STENT-05",
+      "TT-STENT-06",
+      "TT-STENT-07",
+      "TT-STENT-08",
+      "TT-STENT-09",
+      "TT-STENT-10",
+      "TT-MTN-03",
+      "TT-STV-01",
+      "TT-STV-02",
+      "TT-STV-03",
+      "TT-STV-04",
+      "TT-STV-05",
+      "TT-TDPT-01",
+      "TT-TDPT-03",
+      "TT-TTD-01",
+      "TT-TTD-04",
+      "TT-CPR-03"
+    ],
+    "mỗi": [
+      "TT-DHA-04"
+    ],
+    "ghi chép": [
+      "TT-DHA-05"
+    ],
+    "lưu lại": [
+      "TT-DHA-05"
+    ],
+    "thông tin": [
+      "TT-DHA-05"
+    ],
+    "tâm thu": [
+      "TT-DHA-05"
+    ],
+    "trương": [
+      "TT-DHA-05"
+    ],
+    "nhịp": [
+      "TT-DHA-05",
+      "TT-NMCT-05",
+      "TT-NTT-01",
+      "TT-NTT-03",
+      "TT-NTT-04",
+      "TT-NTT-05",
+      "TT-RN-04",
+      "TT-TTD-06"
+    ],
+    "mang": [
+      "TT-DHA-05",
+      "TT-MTN-04",
+      "TT-MTN-05"
+    ],
+    "tái": [
+      "TT-DHA-05",
+      "TT-ST-05",
+      "TT-ST-13",
+      "TT-STENT-06",
+      "TT-MTN-03",
+      "TT-MTN-05",
+      "TT-STV-01",
+      "TT-TDPT-01",
+      "TT-TDPT-02"
+    ],
+    "nhà cao": [
+      "TT-DHA-06"
+    ],
+    "bất thường": [
+      "TT-DHA-06",
+      "TT-ST-02",
+      "TT-ST-10",
+      "TT-ST-11",
+      "TT-STENT-07",
+      "TT-NTT-03",
+      "TT-STV-01",
+      "TT-STV-05",
+      "TT-TBS-01",
+      "TT-TBS-03"
+    ],
+    "kết quả": [
+      "TT-DHA-06",
+      "TT-DHA-07"
+    ],
+    "liên tục": [
+      "TT-DHA-06",
+      "TT-ST-02"
+    ],
+    "đánh": [
+      "TT-DHA-06",
+      "TT-ST-02",
+      "TT-ST-04",
+      "TT-TMCT-04",
+      "TT-NTT-04",
+      "TT-MTN-02",
+      "TT-KKT-05",
+      "TT-HEV-03",
+      "TT-HEV-04",
+      "TT-HOV-03",
+      "TT-HOV-04"
+    ],
+    "khác": [
+      "TT-DHA-06",
+      "TT-NMCT-07",
+      "TT-CPR-02"
+    ],
+    "dội": [
+      "TT-DHA-06"
+    ],
+    "chính xác": [
+      "TT-DHA-07",
+      "TT-TMCT-08",
+      "TT-NTT-05"
+    ],
+    "lặng": [
+      "TT-DHA-07"
+    ],
+    "nhu cầu": [
+      "TT-ST-01"
+    ],
+    "bơm": [
+      "TT-ST-01"
+    ],
+    "đáp": [
+      "TT-ST-01"
+    ],
+    "tính mạng": [
+      "TT-ST-02",
+      "TT-NMCT-03"
+    ],
+    "diễn tiến": [
+      "TT-ST-02",
+      "TT-NMCT-05"
+    ],
+    "tăng nhanh": [
+      "TT-ST-02",
+      "TT-ST-06",
+      "TT-ST-10",
+      "TT-ST-12",
+      "TT-TDPT-03"
+    ],
+    "phù nhiều": [
+      "TT-ST-02",
+      "TT-ST-06",
+      "TT-ST-12"
+    ],
+    "chết": [
+      "TT-ST-02",
+      "TT-NMCT-03"
+    ],
+    "đáng": [
+      "TT-ST-02",
+      "TT-TMCT-04",
+      "TT-NMCT-09",
+      "TT-NTT-02",
+      "TT-RN-02",
+      "TT-HEV-03",
+      "TT-HOV-04"
+    ],
+    "từng": [
+      "TT-ST-02",
+      "TT-STV-03",
+      "TT-STV-05",
+      "TT-TDPT-06"
+    ],
+    "mức": [
+      "TT-ST-02",
+      "TT-ST-09",
+      "TT-TMCT-04",
+      "TT-NMCT-07",
+      "TT-HEV-03",
+      "TT-HEV-04",
+      "TT-HOV-03",
+      "TT-HOV-04",
+      "TT-HOV-05",
+      "TT-TBS-03",
+      "TT-TDPT-06",
+      "TT-TTD-06",
+      "TT-TTD-07"
+    ],
+    "cân": [
+      "TT-ST-02",
+      "TT-ST-06",
+      "TT-ST-12",
+      "TT-TDPT-03"
+    ],
+    "nguyên nhân": [
+      "TT-ST-03",
+      "TT-ST-05",
+      "TT-ST-14",
+      "TT-TMCT-02",
+      "TT-KKT-05"
+    ],
+    "van tim": [
+      "TT-ST-03",
+      "TT-ST-14"
+    ],
+    "thường gặp": [
+      "TT-ST-03",
+      "TT-ST-14",
+      "TT-TMCT-03",
+      "TT-TMCT-08"
+    ],
+    "mắc": [
+      "TT-ST-03"
+    ],
+    "chữa khỏi": [
+      "TT-ST-04"
+    ],
+    "hoàn toàn": [
+      "TT-ST-04",
+      "TT-TTD-01"
+    ],
+    "dứt điểm": [
+      "TT-ST-04"
+    ],
+    "tập trung": [
+      "TT-ST-04"
+    ],
+    "vào kết": [
+      "TT-ST-04"
+    ],
+    "lối sống": [
+      "TT-ST-04",
+      "TT-TMCT-05"
+    ],
+    "khả năng": [
+      "TT-ST-04",
+      "TT-TBS-03"
+    ],
+    "cải thiện": [
+      "TT-ST-04",
+      "TT-ST-06",
+      "TT-ST-12",
+      "TT-STENT-02",
+      "TT-TDPT-03"
+    ],
+    "từng trường": [
+      "TT-ST-04",
+      "TT-HEV-04"
+    ],
+    "việc": [
+      "TT-ST-04",
+      "TT-NMCT-06",
+      "TT-STENT-04",
+      "TT-TDPT-02",
+      "TT-TTD-08"
+    ],
+    "thuốc": [
+      "TT-ST-04",
+      "TT-ST-05",
+      "TT-TMCT-05",
+      "TT-TMCT-06",
+      "TT-HEV-04"
+    ],
+    "hẳn": [
+      "TT-ST-04"
+    ],
+    "cập": [
+      "TT-ST-04",
+      "TT-NMCT-08",
+      "TT-STENT-09",
+      "TT-HEV-05"
+    ],
+    "phẫu thuật": [
+      "TT-ST-05",
+      "TT-STENT-08",
+      "TT-HEV-04",
+      "TT-TDPT-01",
+      "TT-TDPT-02",
+      "TT-TDPT-03",
+      "TT-TDPT-04",
+      "TT-TDPT-05",
+      "TT-TDPT-06",
+      "TT-TDPT-07"
+    ],
+    "chữa bằng": [
+      "TT-ST-05",
+      "TT-TMCT-05",
+      "TT-RN-04",
+      "TT-HEV-04",
+      "TT-HOV-03"
+    ],
+    "phương pháp": [
+      "TT-ST-05"
+    ],
+    "tập luyện": [
+      "TT-ST-05",
+      "TT-ST-13",
+      "TT-STENT-05",
+      "TT-STENT-09"
+    ],
+    "đúng hẹn": [
+      "TT-ST-05",
+      "TT-ST-13",
+      "TT-STENT-06",
+      "TT-TDPT-01",
+      "TT-TDPT-02"
+    ],
+    "can thiệp": [
+      "TT-ST-05",
+      "TT-TMCT-05",
+      "TT-STENT-08",
+      "TT-HEV-04"
+    ],
+    "cấy thiết": [
+      "TT-ST-05"
+    ],
+    "trường": [
+      "TT-ST-05",
+      "TT-STV-05"
+    ],
+    "trợ": [
+      "TT-ST-05",
+      "TT-MTN-01",
+      "TT-MTN-02",
+      "TT-HOV-05",
+      "TT-CDA-04"
+    ],
+    "bệnh viện": [
+      "TT-ST-06",
+      "TT-ST-12",
+      "TT-ST-13",
+      "TT-NMCT-04",
+      "TT-NMCT-05"
+    ],
+    "ngất": [
+      "TT-ST-06",
+      "TT-ST-12",
+      "TT-NMCT-05",
+      "TT-NTT-02",
+      "TT-NTT-03",
+      "TT-NTT-05",
+      "TT-KKT-01",
+      "TT-KKT-05",
+      "TT-HEV-02",
+      "TT-HEV-03",
+      "TT-HEV-05"
+    ],
+    "khạc bọt": [
+      "TT-ST-06",
+      "TT-ST-12"
+    ],
+    "tím tái": [
+      "TT-ST-06",
+      "TT-ST-12"
+    ],
+    "hồng": [
+      "TT-ST-06",
+      "TT-ST-12"
+    ],
+    "lúc": [
+      "TT-ST-06",
+      "TT-NTT-04",
+      "TT-KKT-05"
+    ],
+    "vào": [
+      "TT-ST-06",
+      "TT-ST-10",
+      "TT-ST-13",
+      "TT-STENT-01",
+      "TT-STENT-08",
+      "TT-TBS-03"
+    ],
+    "mệt": [
+      "TT-ST-06",
+      "TT-ST-12",
+      "TT-TMCT-03",
+      "TT-TMCT-04",
+      "TT-TMCT-08"
+    ],
+    "lượng nước": [
+      "TT-ST-07",
+      "TT-ST-08"
+    ],
+    "hạn": [
+      "TT-ST-07",
+      "TT-ST-13",
+      "TT-CDA-07"
+    ],
+    "kiêng món": [
+      "TT-ST-08"
+    ],
+    "nhiều muối": [
+      "TT-ST-08",
+      "TT-CDA-06",
+      "TT-CDA-07"
+    ],
+    "mặn": [
+      "TT-ST-08",
+      "TT-CDA-01",
+      "TT-CDA-06"
+    ],
+    "luyện phù": [
+      "TT-ST-09"
+    ],
+    "theo hướng": [
+      "TT-ST-09"
+    ],
+    "toàn": [
+      "TT-ST-09",
+      "TT-NMCT-01",
+      "TT-NMCT-03",
+      "TT-NMCT-07",
+      "TT-STENT-09"
+    ],
+    "thời điểm": [
+      "TT-ST-10",
+      "TT-ST-13"
+    ],
+    "phát": [
+      "TT-ST-10",
+      "TT-STV-05",
+      "TT-TBS-03",
+      "TT-DQ-06"
+    ],
+    "dịch": [
+      "TT-ST-10",
+      "TT-ST-11"
+    ],
+    "sáng": [
+      "TT-ST-10"
+    ],
+    "sinh": [
+      "TT-ST-10"
+    ],
+    "liên": [
+      "TT-ST-10",
+      "TT-ST-11",
+      "TT-STENT-07",
+      "TT-STV-05",
+      "TT-TDPT-03"
+    ],
+    "sớm": [
+      "TT-ST-10",
+      "TT-NTT-04",
+      "TT-KKT-01",
+      "TT-KKT-02",
+      "TT-KKT-03",
+      "TT-KKT-04",
+      "TT-KKT-05",
+      "TT-TBS-02",
+      "TT-TBS-03",
+      "TT-TBS-04"
+    ],
+    "trở": [
+      "TT-ST-10",
+      "TT-ST-13"
+    ],
+    "2kg": [
+      "TT-ST-10"
+    ],
+    "tăng 2kg": [
+      "TT-ST-11"
+    ],
+    "vài ngày": [
+      "TT-ST-11"
+    ],
+    "nhanh": [
+      "TT-ST-11"
+    ],
+    "trở nặng": [
+      "TT-ST-12"
+    ],
+    "biểu": [
+      "TT-ST-12",
+      "TT-TMCT-03",
+      "TT-NMCT-02",
+      "TT-HEV-02"
+    ],
+    "xấu": [
+      "TT-ST-12"
+    ],
+    "lưu": [
+      "TT-ST-12",
+      "TT-ST-13",
+      "TT-MTN-03",
+      "TT-STV-01",
+      "TT-TDPT-03"
+    ],
+    "tiếp chăm": [
+      "TT-ST-13"
+    ],
+    "tuân thủ": [
+      "TT-ST-13",
+      "TT-RN-05"
+    ],
+    "nước": [
+      "TT-ST-13"
+    ],
+    "sóc": [
+      "TT-ST-13"
+    ],
+    "kịp": [
+      "TT-ST-13"
+    ],
+    "liên quan": [
+      "TT-ST-14",
+      "TT-TMCT-04",
+      "TT-TMCT-09",
+      "TT-TMCT-10",
+      "TT-STENT-04",
+      "TT-NTT-02",
+      "TT-NTT-05",
+      "TT-RN-03",
+      "TT-KKT-03",
+      "TT-HEV-05"
+    ],
+    "bên cạnh": [
+      "TT-ST-14"
+    ],
+    "thiếu máu cơ tim": [
+      "TT-TMCT-01",
+      "TT-TMCT-02",
+      "TT-TMCT-03",
+      "TT-TMCT-04",
+      "TT-TMCT-05",
+      "TT-TMCT-06",
+      "TT-TMCT-07",
+      "TT-TMCT-08",
+      "TT-TMCT-09",
+      "TT-TMCT-10",
+      "TT-NMCT-07",
+      "TT-STENT-02"
+    ],
+    "động mạch vành": [
+      "TT-TMCT-01",
+      "TT-TMCT-02",
+      "TT-TMCT-04",
+      "TT-NMCT-01",
+      "TT-NMCT-03",
+      "TT-NMCT-07",
+      "TT-STENT-01",
+      "TT-STENT-08"
+    ],
+    "cung": [
+      "TT-TMCT-01",
+      "TT-NMCT-07"
+    ],
+    "thường": [
+      "TT-TMCT-01",
+      "TT-TMCT-02"
+    ],
+    "xảy": [
+      "TT-TMCT-01"
+    ],
+    "oxy": [
+      "TT-TMCT-01",
+      "TT-TMCT-02",
+      "TT-NMCT-07"
+    ],
+    "hẹp": [
+      "TT-TMCT-01",
+      "TT-TMCT-02",
+      "TT-TMCT-04",
+      "TT-NMCT-07"
+    ],
+    "khiến lượng": [
+      "TT-TMCT-02"
+    ],
+    "đau tức": [
+      "TT-TMCT-03",
+      "TT-TMCT-04"
+    ],
+    "ngực": [
+      "TT-TMCT-03",
+      "TT-TMCT-04"
+    ],
+    "thiết": [
+      "TT-TMCT-05",
+      "TT-MTN-01"
+    ],
+    "đái tháo": [
+      "TT-TMCT-06",
+      "TT-TMCT-10",
+      "TT-KKT-04"
+    ],
+    "khuyến nghị": [
+      "TT-TMCT-07",
+      "TT-KKT-03",
+      "TT-KKT-05",
+      "TT-TBS-04",
+      "TT-CDA-08"
+    ],
+    "chẩn đoán": [
+      "TT-TMCT-08"
+    ],
+    "tức": [
+      "TT-TMCT-08"
+    ],
+    "cholesterol": [
+      "TT-TMCT-09"
+    ],
+    "tiểu đường": [
+      "TT-TMCT-10"
+    ],
+    "tăng nguy": [
+      "TT-TMCT-10",
+      "TT-RN-01",
+      "TT-RN-03"
+    ],
+    "tắc hoàn": [
+      "TT-NMCT-01",
+      "TT-NMCT-03",
+      "TT-NMCT-07"
+    ],
+    "gây hoại": [
+      "TT-NMCT-01",
+      "TT-NMCT-03",
+      "TT-NMCT-07"
+    ],
+    "buồn nôn": [
+      "TT-NMCT-02",
+      "TT-NMCT-08"
+    ],
+    "tay trái": [
+      "TT-NMCT-02",
+      "TT-NMCT-06"
+    ],
+    "nhận": [
+      "TT-NMCT-02",
+      "TT-DQ-01",
+      "TT-DQ-02",
+      "TT-DQ-03",
+      "TT-DQ-04",
+      "TT-DQ-06"
+    ],
+    "kiểu": [
+      "TT-NMCT-02"
+    ],
+    "hôi": [
+      "TT-NMCT-02",
+      "TT-NMCT-06",
+      "TT-NMCT-08"
+    ],
+    "lan": [
+      "TT-NMCT-02"
+    ],
+    "hàm": [
+      "TT-NMCT-02",
+      "TT-NMCT-06"
+    ],
+    "trí": [
+      "TT-NMCT-03",
+      "TT-NMCT-04",
+      "TT-STV-02",
+      "TT-DQ-05",
+      "TT-CPR-01",
+      "TT-CPR-03",
+      "TT-CPR-04",
+      "TT-CPR-05"
+    ],
+    "nghi ngờ": [
+      "TT-NMCT-04",
+      "TT-NMCT-05",
+      "TT-TBS-04",
+      "TT-DQ-05",
+      "TT-DQ-07",
+      "TT-CPR-02"
+    ],
+    "gọi": [
+      "TT-NMCT-04",
+      "TT-NMCT-05",
+      "TT-NMCT-09",
+      "TT-DQ-03",
+      "TT-DQ-04",
+      "TT-DQ-05",
+      "TT-DQ-06",
+      "TT-DQ-07",
+      "TT-CPR-01",
+      "TT-CPR-02",
+      "TT-CPR-03"
+    ],
+    "lái": [
+      "TT-NMCT-04",
+      "TT-NMCT-05"
+    ],
+    "khuyến cáo": [
+      "TT-NMCT-05",
+      "TT-STENT-10",
+      "TT-STV-02",
+      "TT-TDPT-03",
+      "TT-TDPT-05",
+      "TT-TDPT-06",
+      "TT-TDPT-07",
+      "TT-TTD-07"
+    ],
+    "xấu bất": [
+      "TT-NMCT-05"
+    ],
+    "rối loạn": [
+      "TT-NMCT-05"
+    ],
+    "thay": [
+      "TT-NMCT-05"
+    ],
+    "chẩn đoán chính xác": [
+      "TT-NMCT-06"
+    ],
+    "lan vai": [
+      "TT-NMCT-06"
+    ],
+    "nghĩ": [
+      "TT-NMCT-06",
+      "TT-NMCT-09"
+    ],
+    "kèm": [
+      "TT-NMCT-06",
+      "TT-NMCT-08",
+      "TT-NTT-03"
+    ],
+    "giống nhau": [
+      "TT-NMCT-07"
+    ],
+    "nặng hơn": [
+      "TT-NMCT-07"
+    ],
+    "còn": [
+      "TT-NMCT-07",
+      "TT-STENT-09"
+    ],
+    "hôi kèm": [
+      "TT-NMCT-09"
+    ],
+    "đặt stent": [
+      "TT-STENT-01",
+      "TT-STENT-02",
+      "TT-STENT-03",
+      "TT-STENT-04",
+      "TT-STENT-05",
+      "TT-STENT-06",
+      "TT-STENT-07",
+      "TT-STENT-08",
+      "TT-STENT-09",
+      "TT-STENT-10"
+    ],
+    "khung kim": [
+      "TT-STENT-01"
+    ],
+    "giữ lòng": [
+      "TT-STENT-01"
+    ],
+    "thông sau": [
+      "TT-STENT-01"
+    ],
+    "nong bóng": [
+      "TT-STENT-01",
+      "TT-STENT-08"
+    ],
+    "nhỏ": [
+      "TT-STENT-01"
+    ],
+    "mục đích": [
+      "TT-STENT-02"
+    ],
+    "lợi ích": [
+      "TT-STENT-02"
+    ],
+    "lưu lượng": [
+      "TT-STENT-02"
+    ],
+    "giảm": [
+      "TT-STENT-02",
+      "TT-CDA-02"
+    ],
+    "kháng kết": [
+      "TT-STENT-03",
+      "TT-STENT-04"
+    ],
+    "tập tiểu": [
+      "TT-STENT-03",
+      "TT-STENT-04"
+    ],
+    "cầu đúng": [
+      "TT-STENT-03"
+    ],
+    "dài": [
+      "TT-STENT-03",
+      "TT-STENT-09",
+      "TT-RN-05",
+      "TT-STV-03"
+    ],
+    "ngừng thuốc": [
+      "TT-STENT-04"
+    ],
+    "cầu sau": [
+      "TT-STENT-04"
+    ],
+    "sinh hoạt": [
+      "TT-STENT-05"
+    ],
+    "kiêng": [
+      "TT-STENT-05",
+      "TT-CDA-02",
+      "TT-CDA-06"
+    ],
+    "chảy máu": [
+      "TT-STENT-07"
+    ],
+    "truyền thống": [
+      "TT-STENT-08"
+    ],
+    "chi tiết": [
+      "TT-STENT-08",
+      "TT-STV-05",
+      "TT-TBS-04"
+    ],
+    "chuyên khoa": [
+      "TT-STENT-08",
+      "TT-MTN-02",
+      "TT-KKT-01",
+      "TT-HEV-04",
+      "TT-TBS-03",
+      "TT-TBS-04"
+    ],
+    "thủ": [
+      "TT-STENT-08"
+    ],
+    "hết hẳn": [
+      "TT-STENT-09"
+    ],
+    "tái phát": [
+      "TT-STENT-09"
+    ],
+    "khỏi hoàn": [
+      "TT-STENT-09"
+    ],
+    "hiệu quả": [
+      "TT-STENT-09",
+      "TT-TBS-02",
+      "TT-TBS-03"
+    ],
+    "xong": [
+      "TT-STENT-09"
+    ],
+    "hút": [
+      "TT-STENT-09"
+    ],
+    "hẹn": [
+      "TT-STENT-09"
+    ],
+    "ngoại tâm thu": [
+      "TT-NTT-01",
+      "TT-NTT-02",
+      "TT-NTT-03",
+      "TT-NTT-04",
+      "TT-NTT-05"
+    ],
+    "sớm hơn": [
+      "TT-NTT-01",
+      "TT-NTT-05"
+    ],
+    "bình thường": [
+      "TT-NTT-01",
+      "TT-NTT-05",
+      "TT-TDPT-02",
+      "TT-TDPT-06"
+    ],
+    "lành tính": [
+      "TT-NTT-02",
+      "TT-NTT-04"
+    ],
+    "kèm ngất": [
+      "TT-NTT-02",
+      "TT-NTT-05"
+    ],
+    "hồi hộp": [
+      "TT-NTT-03",
+      "TT-NTT-05",
+      "TT-KKT-01",
+      "TT-KKT-02"
+    ],
+    "cũng liên": [
+      "TT-NTT-04"
+    ],
+    "nghiêm trọng": [
+      "TT-NTT-04"
+    ],
+    "quan": [
+      "TT-NTT-04"
+    ],
+    "luôn": [
+      "TT-NTT-04"
+    ],
+    "chắc": [
+      "TT-NTT-04"
+    ],
+    "xác": [
+      "TT-NTT-04"
+    ],
+    "cảm giác": [
+      "TT-NTT-05"
+    ],
+    "đập hụt": [
+      "TT-NTT-05"
+    ],
+    "rung nhĩ": [
+      "TT-RN-01",
+      "TT-RN-02",
+      "TT-RN-03",
+      "TT-RN-04",
+      "TT-RN-05"
+    ],
+    "dạng rối": [
+      "TT-RN-01"
+    ],
+    "loạn nhịp": [
+      "TT-RN-01"
+    ],
+    "huyết khối": [
+      "TT-RN-03",
+      "TT-RN-04",
+      "TT-RN-05"
+    ],
+    "tạo": [
+      "TT-RN-03"
+    ],
+    "yếu": [
+      "TT-RN-03",
+      "TT-CDA-07"
+    ],
+    "tần": [
+      "TT-RN-04",
+      "TT-CPR-03",
+      "TT-CPR-04"
+    ],
+    "chống đông": [
+      "TT-RN-05"
+    ],
+    "giảm nguy": [
+      "TT-RN-05"
+    ],
+    "máy tạo nhịp tim": [
+      "TT-MTN-01",
+      "TT-MTN-02",
+      "TT-MTN-03",
+      "TT-MTN-04",
+      "TT-MTN-05"
+    ],
+    "đập đều": [
+      "TT-MTN-01"
+    ],
+    "chậm": [
+      "TT-MTN-01",
+      "TT-MTN-02"
+    ],
+    "tim mạch": [
+      "TT-MTN-02",
+      "TT-KKT-01",
+      "TT-KKT-03",
+      "TT-KKT-04",
+      "TT-TBS-03",
+      "TT-TBS-04",
+      "TT-CDA-02",
+      "TT-CDA-03",
+      "TT-CDA-04",
+      "TT-CDA-05",
+      "TT-CDA-06",
+      "TT-CDA-07"
+    ],
+    "việc chỉ": [
+      "TT-MTN-02"
+    ],
+    "trường mạnh": [
+      "TT-MTN-03",
+      "TT-MTN-04"
+    ],
+    "nguồn": [
+      "TT-MTN-03",
+      "TT-MTN-04"
+    ],
+    "tránh thiết": [
+      "TT-MTN-04"
+    ],
+    "điện thoại": [
+      "TT-MTN-04"
+    ],
+    "kiểm tra": [
+      "TT-MTN-05"
+    ],
+    "thường xuyên": [
+      "TT-MTN-05",
+      "TT-CDA-04"
+    ],
+    "hoạt": [
+      "TT-MTN-05"
+    ],
+    "khám tim": [
+      "TT-KKT-01",
+      "TT-KKT-02",
+      "TT-KKT-03",
+      "TT-KKT-04",
+      "TT-KKT-05",
+      "TT-TBS-02",
+      "TT-TBS-04"
+    ],
+    "yếu tố nguy cơ": [
+      "TT-KKT-01",
+      "TT-KKT-04"
+    ],
+    "phù chân": [
+      "TT-KKT-01",
+      "TT-KKT-03"
+    ],
+    "đập nhanh": [
+      "TT-KKT-02"
+    ],
+    "sưng": [
+      "TT-KKT-03"
+    ],
+    "béo phì": [
+      "TT-KKT-04",
+      "TT-CDA-04"
+    ],
+    "chưa": [
+      "TT-KKT-04"
+    ],
+    "ràng": [
+      "TT-KKT-04"
+    ],
+    "ngất xỉu": [
+      "TT-KKT-05"
+    ],
+    "cũng": [
+      "TT-KKT-05"
+    ],
+    "thoáng": [
+      "TT-KKT-05"
+    ],
+    "hẹp van tim": [
+      "TT-HEV-01",
+      "TT-HEV-02",
+      "TT-HEV-03",
+      "TT-HEV-04",
+      "TT-HEV-05"
+    ],
+    "cản trở": [
+      "TT-HEV-01",
+      "TT-HEV-03"
+    ],
+    "dòng máu": [
+      "TT-HEV-01",
+      "TT-HEV-03"
+    ],
+    "tùy vào": [
+      "TT-HEV-03",
+      "TT-HOV-04"
+    ],
+    "phương": [
+      "TT-HEV-04"
+    ],
+    "quyết": [
+      "TT-HEV-04",
+      "TT-HOV-05"
+    ],
+    "tùy": [
+      "TT-HEV-04"
+    ],
+    "dựa": [
+      "TT-HEV-04",
+      "TT-HOV-03",
+      "TT-STV-04"
+    ],
+    "gây ngất": [
+      "TT-HEV-05"
+    ],
+    "hở van tim": [
+      "TT-HOV-01",
+      "TT-HOV-02",
+      "TT-HOV-03",
+      "TT-HOV-04",
+      "TT-HOV-05"
+    ],
+    "khiến máu phụt ngược": [
+      "TT-HOV-01"
+    ],
+    "bằng siêu": [
+      "TT-HOV-02",
+      "TT-HOV-04"
+    ],
+    "siêu": [
+      "TT-HOV-03"
+    ],
+    "lại siêu": [
+      "TT-HOV-05"
+    ],
+    "chức năng": [
+      "TT-HOV-05"
+    ],
+    "thời gian": [
+      "TT-HOV-05",
+      "TT-STV-03",
+      "TT-DQ-05",
+      "TT-DQ-06"
+    ],
+    "hướng": [
+      "TT-HOV-05"
+    ],
+    "thay van tim": [
+      "TT-STV-01",
+      "TT-STV-02",
+      "TT-STV-03",
+      "TT-STV-04",
+      "TT-STV-05"
+    ],
+    "chăm sóc": [
+      "TT-STV-01",
+      "TT-STV-02",
+      "TT-TDPT-01"
+    ],
+    "phòng nhiễm": [
+      "TT-STV-01"
+    ],
+    "khuẩn": [
+      "TT-STV-01"
+    ],
+    "nhiễm khuẩn": [
+      "TT-STV-02"
+    ],
+    "phần quan": [
+      "TT-STV-02",
+      "TT-TDPT-07"
+    ],
+    "trọng": [
+      "TT-STV-02",
+      "TT-TDPT-07"
+    ],
+    "tùy thuộc": [
+      "TT-STV-03",
+      "TT-TBS-03"
+    ],
+    "lịch tái": [
+      "TT-STV-04"
+    ],
+    "lần": [
+      "TT-STV-04"
+    ],
+    "liệt": [
+      "TT-STV-05",
+      "TT-TBS-04",
+      "TT-DQ-03"
+    ],
+    "riêng": [
+      "TT-STV-05"
+    ],
+    "tim bẩm sinh": [
+      "TT-TBS-01",
+      "TT-TBS-02",
+      "TT-TBS-03",
+      "TT-TBS-04",
+      "TT-TDPT-05",
+      "TT-TDPT-06"
+    ],
+    "cấu trúc": [
+      "TT-TBS-01"
+    ],
+    "trẻ": [
+      "TT-TBS-01",
+      "TT-TBS-03",
+      "TT-TDPT-01"
+    ],
+    "trẻ phát": [
+      "TT-TBS-02"
+    ],
+    "lợi": [
+      "TT-TBS-02",
+      "TT-CDA-03",
+      "TT-CDA-05"
+    ],
+    "hơn": [
+      "TT-TBS-02"
+    ],
+    "sống bình": [
+      "TT-TBS-03"
+    ],
+    "nhi đánh": [
+      "TT-TBS-03"
+    ],
+    "chữa": [
+      "TT-TBS-03"
+    ],
+    "khỏi": [
+      "TT-TBS-03"
+    ],
+    "việc phát": [
+      "TT-TBS-04"
+    ],
+    "đưa trẻ": [
+      "TT-TBS-04"
+    ],
+    "theo lịch": [
+      "TT-TBS-04"
+    ],
+    "quả": [
+      "TT-TBS-04"
+    ],
+    "cha": [
+      "TT-TBS-04"
+    ],
+    "nhi": [
+      "TT-TBS-04"
+    ],
+    "thuốc đầy": [
+      "TT-TDPT-01",
+      "TT-TDPT-02"
+    ],
+    "tăng trưởng": [
+      "TT-TDPT-01",
+      "TT-TDPT-02"
+    ],
+    "phát triển": [
+      "TT-TDPT-02"
+    ],
+    "chiều cao": [
+      "TT-TDPT-02"
+    ],
+    "trẻ sau": [
+      "TT-TDPT-02",
+      "TT-TDPT-05",
+      "TT-TDPT-06",
+      "TT-TDPT-07"
+    ],
+    "mệt nhiều": [
+      "TT-TDPT-03"
+    ],
+    "chăm sóc lâu dài": [
+      "TT-TDPT-04",
+      "TT-TDPT-05",
+      "TT-TDPT-06",
+      "TT-TDPT-07"
+    ],
+    "hạn sau": [
+      "TT-TDPT-04"
+    ],
+    "tiêm chủng": [
+      "TT-TDPT-04",
+      "TT-TDPT-05"
+    ],
+    "phòng": [
+      "TT-TDPT-05"
+    ],
+    "lịch": [
+      "TT-TDPT-05"
+    ],
+    "vắc": [
+      "TT-TDPT-05"
+    ],
+    "chơi đùa": [
+      "TT-TDPT-06"
+    ],
+    "bởi": [
+      "TT-TDPT-07"
+    ],
+    "kiêng vận": [
+      "TT-TTD-01"
+    ],
+    "bắt đầu": [
+      "TT-TTD-01",
+      "TT-TTD-08"
+    ],
+    "tăng dần": [
+      "TT-TTD-01",
+      "TT-TTD-02"
+    ],
+    "cường": [
+      "TT-TTD-01",
+      "TT-TTD-02",
+      "TT-TTD-08"
+    ],
+    "nhẹ": [
+      "TT-TTD-01",
+      "TT-TTD-02"
+    ],
+    "đúng bắt": [
+      "TT-TTD-02"
+    ],
+    "luyện sau": [
+      "TT-TTD-02"
+    ],
+    "ngừng lại": [
+      "TT-TTD-03"
+    ],
+    "dừng ngay": [
+      "TT-TTD-03"
+    ],
+    "chóng mặt": [
+      "TT-TTD-03",
+      "TT-TTD-07"
+    ],
+    "đi bộ": [
+      "TT-TTD-04",
+      "TT-TTD-05",
+      "TT-TTD-08"
+    ],
+    "mấy lần": [
+      "TT-TTD-04"
+    ],
+    "phút ngày": [
+      "TT-TTD-04",
+      "TT-TTD-08"
+    ],
+    "tuần": [
+      "TT-TTD-04",
+      "TT-TTD-08"
+    ],
+    "khởi": [
+      "TT-TTD-04",
+      "TT-TTD-05"
+    ],
+    "chương": [
+      "TT-TTD-08"
+    ],
+    "luyện": [
+      "TT-TTD-08"
+    ],
+    "muối mỗi": [
+      "TT-CDA-01"
+    ],
+    "nêm nếm": [
+      "TT-CDA-01"
+    ],
+    "gam": [
+      "TT-CDA-01"
+    ],
+    "mỡ động vật": [
+      "TT-CDA-02"
+    ],
+    "tiên dầu": [
+      "TT-CDA-02"
+    ],
+    "tăng chất": [
+      "TT-CDA-03"
+    ],
+    "dạng": [
+      "TT-CDA-03"
+    ],
+    "vitamin": [
+      "TT-CDA-03"
+    ],
+    "khoáng": [
+      "TT-CDA-03"
+    ],
+    "bằng": [
+      "TT-CDA-04"
+    ],
+    "giữ": [
+      "TT-CDA-04"
+    ],
+    "bmi": [
+      "TT-CDA-04"
+    ],
+    "đối": [
+      "TT-CDA-04",
+      "TT-DQ-06"
+    ],
+    "tiên": [
+      "TT-CDA-05",
+      "TT-CPR-03"
+    ],
+    "bảo": [
+      "TT-CDA-05",
+      "TT-CDA-07"
+    ],
+    "chế biến": [
+      "TT-CDA-07"
+    ],
+    "sẵn ảnh": [
+      "TT-CDA-07"
+    ],
+    "thường chứa": [
+      "TT-CDA-07"
+    ],
+    "hưởng": [
+      "TT-CDA-07"
+    ],
+    "hạt hạnh": [
+      "TT-CDA-08"
+    ],
+    "nhân": [
+      "TT-CDA-08"
+    ],
+    "nguyên": [
+      "TT-CDA-08"
+    ],
+    "fast": [
+      "TT-DQ-01",
+      "TT-DQ-02",
+      "TT-DQ-03",
+      "TT-DQ-04",
+      "TT-DQ-05",
+      "TT-DQ-06",
+      "TT-DQ-07"
+    ],
+    "méo mặt": [
+      "TT-DQ-01",
+      "TT-DQ-02",
+      "TT-DQ-05",
+      "TT-DQ-07"
+    ],
+    "yếu tay": [
+      "TT-DQ-01",
+      "TT-DQ-02",
+      "TT-DQ-03",
+      "TT-DQ-05",
+      "TT-DQ-07"
+    ],
+    "quy tắc": [
+      "TT-DQ-01",
+      "TT-DQ-02",
+      "TT-DQ-03",
+      "TT-DQ-04",
+      "TT-DQ-06",
+      "TT-DQ-07"
+    ],
+    "time gọi": [
+      "TT-DQ-01"
+    ],
+    "dụng": [
+      "TT-DQ-01",
+      "TT-CPR-02"
+    ],
+    "face": [
+      "TT-DQ-01"
+    ],
+    "speech": [
+      "TT-DQ-01"
+    ],
+    "arm": [
+      "TT-DQ-01"
+    ],
+    "lệch": [
+      "TT-DQ-02"
+    ],
+    "miệng": [
+      "TT-DQ-02"
+    ],
+    "ngột": [
+      "TT-DQ-02",
+      "TT-DQ-03",
+      "TT-DQ-04"
+    ],
+    "chính": [
+      "TT-DQ-02",
+      "TT-DQ-03",
+      "TT-DQ-04"
+    ],
+    "bên": [
+      "TT-DQ-02",
+      "TT-DQ-03"
+    ],
+    "bỗng": [
+      "TT-DQ-03",
+      "TT-DQ-04"
+    ],
+    "ngọng": [
+      "TT-DQ-04"
+    ],
+    "nhiên": [
+      "TT-DQ-04"
+    ],
+    "lắp": [
+      "TT-DQ-04"
+    ],
+    "ngay thấy": [
+      "TT-DQ-05"
+    ],
+    "trì hoãn": [
+      "TT-DQ-05"
+    ],
+    "time": [
+      "TT-DQ-05",
+      "TT-DQ-06"
+    ],
+    "chữ": [
+      "TT-DQ-05",
+      "TT-DQ-06"
+    ],
+    "fast nhấn": [
+      "TT-DQ-06"
+    ],
+    "mạnh việc": [
+      "TT-DQ-06"
+    ],
+    "trí kịp": [
+      "TT-DQ-06"
+    ],
+    "vai trò": [
+      "TT-DQ-06"
+    ],
+    "nghi": [
+      "TT-DQ-06"
+    ],
+    "chờ xem": [
+      "TT-DQ-07"
+    ],
+    "hết": [
+      "TT-DQ-07"
+    ],
+    "đợi": [
+      "TT-DQ-07"
+    ],
+    "ép tim ngoài lồng ngực": [
+      "TT-CPR-01",
+      "TT-CPR-03",
+      "TT-CPR-04",
+      "TT-CPR-05"
+    ],
+    "hồi sức tim phổi": [
+      "TT-CPR-01"
+    ],
+    "cpr": [
+      "TT-CPR-01",
+      "TT-CPR-02",
+      "TT-CPR-03",
+      "TT-CPR-04",
+      "TT-CPR-05"
+    ],
+    "đúng tần": [
+      "TT-CPR-01",
+      "TT-CPR-05"
+    ],
+    "đào tạo": [
+      "TT-CPR-01",
+      "TT-CPR-04",
+      "TT-CPR-05"
+    ],
+    "chính thức": [
+      "TT-CPR-01",
+      "TT-CPR-04",
+      "TT-CPR-05"
+    ],
+    "thuật": [
+      "TT-CPR-01",
+      "TT-CPR-04"
+    ],
+    "bản": [
+      "TT-CPR-01",
+      "TT-CPR-02"
+    ],
+    "cập cpr": [
+      "TT-CPR-02"
+    ],
+    "ngưng thở": [
+      "TT-CPR-02"
+    ],
+    "bước đầu": [
+      "TT-CPR-02",
+      "TT-CPR-03"
+    ],
+    "tiên luôn": [
+      "TT-CPR-02"
+    ],
+    "bắt": [
+      "TT-CPR-03"
+    ],
+    "học cpr": [
+      "TT-CPR-04"
+    ],
+    "chỉ giới": [
+      "TT-CPR-04"
+    ],
+    "thiệu khái": [
+      "TT-CPR-04"
+    ],
+    "tham gia": [
+      "TT-CPR-04",
+      "TT-CPR-05"
+    ],
+    "hội chữ": [
+      "TT-CPR-04"
+    ],
+    "hành đúng": [
+      "TT-CPR-04"
+    ],
+    "mạng": [
+      "TT-CPR-04"
+    ],
+    "quát": [
+      "TT-CPR-04"
+    ],
+    "thập": [
+      "TT-CPR-04"
+    ],
+    "đọc": [
+      "TT-CPR-04"
+    ],
+    "lớp": [
+      "TT-CPR-04"
+    ],
+    "nêu chi": [
+      "TT-CPR-05"
+    ],
+    "tiết": [
+      "TT-CPR-05"
+    ],
+    "khóa": [
+      "TT-CPR-05"
+    ]
+  }
+}

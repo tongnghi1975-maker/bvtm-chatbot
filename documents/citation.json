@@ -1,0 +1,2075 @@
+{
+  "version": "1.0",
+  "citations": [
+    {
+      "faq_id": "TT-THA-01",
+      "sources": [
+        {
+          "document": "Cac_bien_chung_tang_huyet_ap_va_cach_phong_ngua.pdf",
+          "page": 2,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-THA-02",
+      "sources": [
+        {
+          "document": "Cac_bien_chung_tang_huyet_ap_va_cach_phong_ngua.pdf",
+          "page": 2,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-THA-03",
+      "sources": [
+        {
+          "document": "Cac_bien_chung_tang_huyet_ap_va_cach_phong_ngua.pdf",
+          "page": 2,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-THA-04",
+      "sources": [
+        {
+          "document": "Cac_bien_chung_tang_huyet_ap_va_cach_phong_ngua.pdf",
+          "page": 2,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-THA-05",
+      "sources": [
+        {
+          "document": "Cac_bien_chung_tang_huyet_ap_va_cach_phong_ngua.pdf",
+          "page": 2,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-THA-06",
+      "sources": [
+        {
+          "document": "Cac_bien_chung_tang_huyet_ap_va_cach_phong_ngua.pdf",
+          "page": 2,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-THA-07",
+      "sources": [
+        {
+          "document": "Cac_bien_chung_tang_huyet_ap_va_cach_phong_ngua.pdf",
+          "page": 2,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-THA-08",
+      "sources": [
+        {
+          "document": "Cac_bien_chung_tang_huyet_ap_va_cach_phong_ngua.pdf",
+          "page": 2,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-THA-09",
+      "sources": [
+        {
+          "document": "Cac_bien_chung_tang_huyet_ap_va_cach_phong_ngua.pdf",
+          "page": 2,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-THA-10",
+      "sources": [
+        {
+          "document": "Cac_bien_chung_tang_huyet_ap_va_cach_phong_ngua.pdf",
+          "page": 2,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-DASH-01",
+      "sources": [
+        {
+          "document": "Che_do_an_DASH_cho_nguoi_tang_huyet_ap.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-DASH-02",
+      "sources": [
+        {
+          "document": "Che_do_an_DASH_cho_nguoi_tang_huyet_ap.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-DASH-03",
+      "sources": [
+        {
+          "document": "Che_do_an_DASH_cho_nguoi_tang_huyet_ap.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-DASH-04",
+      "sources": [
+        {
+          "document": "Che_do_an_DASH_cho_nguoi_tang_huyet_ap.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-DASH-05",
+      "sources": [
+        {
+          "document": "Che_do_an_DASH_cho_nguoi_tang_huyet_ap.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-DASH-06",
+      "sources": [
+        {
+          "document": "Che_do_an_DASH_cho_nguoi_tang_huyet_ap.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-DASH-07",
+      "sources": [
+        {
+          "document": "Che_do_an_DASH_cho_nguoi_tang_huyet_ap.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-DASH-08",
+      "sources": [
+        {
+          "document": "Che_do_an_DASH_cho_nguoi_tang_huyet_ap.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-DHA-01",
+      "sources": [
+        {
+          "document": "Huong_dan_do_huyet_ap_tai_nha_tom_tat.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-DHA-02",
+      "sources": [
+        {
+          "document": "Huong_dan_do_huyet_ap_tai_nha_tom_tat.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-DHA-03",
+      "sources": [
+        {
+          "document": "Huong_dan_do_huyet_ap_tai_nha_tom_tat.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-DHA-04",
+      "sources": [
+        {
+          "document": "Huong_dan_do_huyet_ap_tai_nha_tom_tat.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-DHA-05",
+      "sources": [
+        {
+          "document": "Huong_dan_do_huyet_ap_tai_nha_tom_tat.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-DHA-06",
+      "sources": [
+        {
+          "document": "Huong_dan_do_huyet_ap_tai_nha_tom_tat.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-DHA-07",
+      "sources": [
+        {
+          "document": "Huong_dan_do_huyet_ap_tai_nha_tom_tat.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-ST-01",
+      "sources": [
+        {
+          "document": "01_Suy_tim_la_gi.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "03_Dieu_tri_suy_tim.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "04_Che_do_an_cho_nguoi_suy_tim.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "05_Theo_doi_can_nang_moi_ngay.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "06_Khi_nao_phai_nhap_vien.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-ST-02",
+      "sources": [
+        {
+          "document": "01_Suy_tim_la_gi.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "03_Dieu_tri_suy_tim.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "04_Che_do_an_cho_nguoi_suy_tim.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "05_Theo_doi_can_nang_moi_ngay.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "06_Khi_nao_phai_nhap_vien.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-ST-03",
+      "sources": [
+        {
+          "document": "01_Suy_tim_la_gi.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "03_Dieu_tri_suy_tim.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "04_Che_do_an_cho_nguoi_suy_tim.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "05_Theo_doi_can_nang_moi_ngay.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "06_Khi_nao_phai_nhap_vien.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-ST-04",
+      "sources": [
+        {
+          "document": "01_Suy_tim_la_gi.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "03_Dieu_tri_suy_tim.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "04_Che_do_an_cho_nguoi_suy_tim.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "05_Theo_doi_can_nang_moi_ngay.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "06_Khi_nao_phai_nhap_vien.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-ST-05",
+      "sources": [
+        {
+          "document": "01_Suy_tim_la_gi.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "03_Dieu_tri_suy_tim.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "04_Che_do_an_cho_nguoi_suy_tim.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "05_Theo_doi_can_nang_moi_ngay.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "06_Khi_nao_phai_nhap_vien.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-ST-06",
+      "sources": [
+        {
+          "document": "01_Suy_tim_la_gi.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "03_Dieu_tri_suy_tim.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "04_Che_do_an_cho_nguoi_suy_tim.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "05_Theo_doi_can_nang_moi_ngay.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "06_Khi_nao_phai_nhap_vien.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-ST-07",
+      "sources": [
+        {
+          "document": "01_Suy_tim_la_gi.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "03_Dieu_tri_suy_tim.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "04_Che_do_an_cho_nguoi_suy_tim.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "05_Theo_doi_can_nang_moi_ngay.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "06_Khi_nao_phai_nhap_vien.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-ST-08",
+      "sources": [
+        {
+          "document": "01_Suy_tim_la_gi.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "03_Dieu_tri_suy_tim.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "04_Che_do_an_cho_nguoi_suy_tim.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "05_Theo_doi_can_nang_moi_ngay.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "06_Khi_nao_phai_nhap_vien.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-ST-09",
+      "sources": [
+        {
+          "document": "01_Suy_tim_la_gi.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "03_Dieu_tri_suy_tim.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "04_Che_do_an_cho_nguoi_suy_tim.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "05_Theo_doi_can_nang_moi_ngay.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "06_Khi_nao_phai_nhap_vien.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-ST-10",
+      "sources": [
+        {
+          "document": "01_Suy_tim_la_gi.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "03_Dieu_tri_suy_tim.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "04_Che_do_an_cho_nguoi_suy_tim.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "05_Theo_doi_can_nang_moi_ngay.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "06_Khi_nao_phai_nhap_vien.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-ST-11",
+      "sources": [
+        {
+          "document": "01_Suy_tim_la_gi.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "03_Dieu_tri_suy_tim.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "04_Che_do_an_cho_nguoi_suy_tim.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "05_Theo_doi_can_nang_moi_ngay.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "06_Khi_nao_phai_nhap_vien.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-ST-12",
+      "sources": [
+        {
+          "document": "01_Suy_tim_la_gi.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "03_Dieu_tri_suy_tim.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "04_Che_do_an_cho_nguoi_suy_tim.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "05_Theo_doi_can_nang_moi_ngay.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "06_Khi_nao_phai_nhap_vien.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-ST-13",
+      "sources": [
+        {
+          "document": "01_Suy_tim_la_gi.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "03_Dieu_tri_suy_tim.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "04_Che_do_an_cho_nguoi_suy_tim.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "05_Theo_doi_can_nang_moi_ngay.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "06_Khi_nao_phai_nhap_vien.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-ST-14",
+      "sources": [
+        {
+          "document": "01_Suy_tim_la_gi.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "03_Dieu_tri_suy_tim.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "04_Che_do_an_cho_nguoi_suy_tim.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "05_Theo_doi_can_nang_moi_ngay.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "06_Khi_nao_phai_nhap_vien.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-TMCT-01",
+      "sources": [
+        {
+          "document": "01_Thieu_mau_co_tim.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-TMCT-02",
+      "sources": [
+        {
+          "document": "01_Thieu_mau_co_tim.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-TMCT-03",
+      "sources": [
+        {
+          "document": "01_Thieu_mau_co_tim.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-TMCT-04",
+      "sources": [
+        {
+          "document": "01_Thieu_mau_co_tim.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-TMCT-05",
+      "sources": [
+        {
+          "document": "01_Thieu_mau_co_tim.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-TMCT-06",
+      "sources": [
+        {
+          "document": "01_Thieu_mau_co_tim.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-TMCT-07",
+      "sources": [
+        {
+          "document": "01_Thieu_mau_co_tim.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-TMCT-08",
+      "sources": [
+        {
+          "document": "01_Thieu_mau_co_tim.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-TMCT-09",
+      "sources": [
+        {
+          "document": "01_Thieu_mau_co_tim.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-TMCT-10",
+      "sources": [
+        {
+          "document": "01_Thieu_mau_co_tim.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-NMCT-01",
+      "sources": [
+        {
+          "document": "02_Nhoi_mau_co_tim.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "N10_02_Nhan_biet_nhoi_mau_co_tim.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-NMCT-02",
+      "sources": [
+        {
+          "document": "02_Nhoi_mau_co_tim.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "N10_02_Nhan_biet_nhoi_mau_co_tim.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-NMCT-03",
+      "sources": [
+        {
+          "document": "02_Nhoi_mau_co_tim.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "N10_02_Nhan_biet_nhoi_mau_co_tim.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-NMCT-04",
+      "sources": [
+        {
+          "document": "02_Nhoi_mau_co_tim.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "N10_02_Nhan_biet_nhoi_mau_co_tim.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-NMCT-05",
+      "sources": [
+        {
+          "document": "02_Nhoi_mau_co_tim.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "N10_02_Nhan_biet_nhoi_mau_co_tim.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-NMCT-06",
+      "sources": [
+        {
+          "document": "02_Nhoi_mau_co_tim.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "N10_02_Nhan_biet_nhoi_mau_co_tim.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-NMCT-07",
+      "sources": [
+        {
+          "document": "02_Nhoi_mau_co_tim.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "N10_02_Nhan_biet_nhoi_mau_co_tim.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-NMCT-08",
+      "sources": [
+        {
+          "document": "02_Nhoi_mau_co_tim.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "N10_02_Nhan_biet_nhoi_mau_co_tim.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-NMCT-09",
+      "sources": [
+        {
+          "document": "02_Nhoi_mau_co_tim.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "N10_02_Nhan_biet_nhoi_mau_co_tim.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-STENT-01",
+      "sources": [
+        {
+          "document": "03_Dat_Stent_la_gi.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "04_Sau_dat_stent_can_luu_y_gi.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-STENT-02",
+      "sources": [
+        {
+          "document": "03_Dat_Stent_la_gi.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "04_Sau_dat_stent_can_luu_y_gi.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-STENT-03",
+      "sources": [
+        {
+          "document": "03_Dat_Stent_la_gi.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "04_Sau_dat_stent_can_luu_y_gi.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-STENT-04",
+      "sources": [
+        {
+          "document": "03_Dat_Stent_la_gi.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "04_Sau_dat_stent_can_luu_y_gi.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-STENT-05",
+      "sources": [
+        {
+          "document": "03_Dat_Stent_la_gi.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "04_Sau_dat_stent_can_luu_y_gi.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-STENT-06",
+      "sources": [
+        {
+          "document": "03_Dat_Stent_la_gi.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "04_Sau_dat_stent_can_luu_y_gi.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-STENT-07",
+      "sources": [
+        {
+          "document": "03_Dat_Stent_la_gi.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "04_Sau_dat_stent_can_luu_y_gi.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-STENT-08",
+      "sources": [
+        {
+          "document": "03_Dat_Stent_la_gi.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "04_Sau_dat_stent_can_luu_y_gi.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-STENT-09",
+      "sources": [
+        {
+          "document": "03_Dat_Stent_la_gi.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "04_Sau_dat_stent_can_luu_y_gi.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-STENT-10",
+      "sources": [
+        {
+          "document": "03_Dat_Stent_la_gi.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "04_Sau_dat_stent_can_luu_y_gi.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-NTT-01",
+      "sources": [
+        {
+          "document": "N5_01_Ngoai_tam_thu.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-NTT-02",
+      "sources": [
+        {
+          "document": "N5_01_Ngoai_tam_thu.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-NTT-03",
+      "sources": [
+        {
+          "document": "N5_01_Ngoai_tam_thu.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-NTT-04",
+      "sources": [
+        {
+          "document": "N5_01_Ngoai_tam_thu.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-NTT-05",
+      "sources": [
+        {
+          "document": "N5_01_Ngoai_tam_thu.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-RN-01",
+      "sources": [
+        {
+          "document": "N5_02_Rung_nhi.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-RN-02",
+      "sources": [
+        {
+          "document": "N5_02_Rung_nhi.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-RN-03",
+      "sources": [
+        {
+          "document": "N5_02_Rung_nhi.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-RN-04",
+      "sources": [
+        {
+          "document": "N5_02_Rung_nhi.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-RN-05",
+      "sources": [
+        {
+          "document": "N5_02_Rung_nhi.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-MTN-01",
+      "sources": [
+        {
+          "document": "N5_03_May_tao_nhip_tim.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-MTN-02",
+      "sources": [
+        {
+          "document": "N5_03_May_tao_nhip_tim.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-MTN-03",
+      "sources": [
+        {
+          "document": "N5_03_May_tao_nhip_tim.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-MTN-04",
+      "sources": [
+        {
+          "document": "N5_03_May_tao_nhip_tim.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-MTN-05",
+      "sources": [
+        {
+          "document": "N5_03_May_tao_nhip_tim.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-KKT-01",
+      "sources": [
+        {
+          "document": "N5_04_Khi_nao_can_kham_tim.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-KKT-02",
+      "sources": [
+        {
+          "document": "N5_04_Khi_nao_can_kham_tim.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-KKT-03",
+      "sources": [
+        {
+          "document": "N5_04_Khi_nao_can_kham_tim.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-KKT-04",
+      "sources": [
+        {
+          "document": "N5_04_Khi_nao_can_kham_tim.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-KKT-05",
+      "sources": [
+        {
+          "document": "N5_04_Khi_nao_can_kham_tim.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-HEV-01",
+      "sources": [
+        {
+          "document": "N6_01_Hep_van_tim.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-HEV-02",
+      "sources": [
+        {
+          "document": "N6_01_Hep_van_tim.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-HEV-03",
+      "sources": [
+        {
+          "document": "N6_01_Hep_van_tim.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-HEV-04",
+      "sources": [
+        {
+          "document": "N6_01_Hep_van_tim.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-HEV-05",
+      "sources": [
+        {
+          "document": "N6_01_Hep_van_tim.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-HOV-01",
+      "sources": [
+        {
+          "document": "N6_02_Ho_van_tim.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-HOV-02",
+      "sources": [
+        {
+          "document": "N6_02_Ho_van_tim.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-HOV-03",
+      "sources": [
+        {
+          "document": "N6_02_Ho_van_tim.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-HOV-04",
+      "sources": [
+        {
+          "document": "N6_02_Ho_van_tim.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-HOV-05",
+      "sources": [
+        {
+          "document": "N6_02_Ho_van_tim.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-STV-01",
+      "sources": [
+        {
+          "document": "N6_03_Sau_thay_van_tim.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-STV-02",
+      "sources": [
+        {
+          "document": "N6_03_Sau_thay_van_tim.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-STV-03",
+      "sources": [
+        {
+          "document": "N6_03_Sau_thay_van_tim.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-STV-04",
+      "sources": [
+        {
+          "document": "N6_03_Sau_thay_van_tim.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-STV-05",
+      "sources": [
+        {
+          "document": "N6_03_Sau_thay_van_tim.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-TBS-01",
+      "sources": [
+        {
+          "document": "N7_01_Tim_bam_sinh_tre_em.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-TBS-02",
+      "sources": [
+        {
+          "document": "N7_01_Tim_bam_sinh_tre_em.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-TBS-03",
+      "sources": [
+        {
+          "document": "N7_01_Tim_bam_sinh_tre_em.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-TBS-04",
+      "sources": [
+        {
+          "document": "N7_01_Tim_bam_sinh_tre_em.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-TDPT-01",
+      "sources": [
+        {
+          "document": "N7_02_Theo_doi_sau_phau_thuat.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "N7_03_Cham_soc_lau_dai.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-TDPT-02",
+      "sources": [
+        {
+          "document": "N7_02_Theo_doi_sau_phau_thuat.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "N7_03_Cham_soc_lau_dai.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-TDPT-03",
+      "sources": [
+        {
+          "document": "N7_02_Theo_doi_sau_phau_thuat.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "N7_03_Cham_soc_lau_dai.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-TDPT-04",
+      "sources": [
+        {
+          "document": "N7_02_Theo_doi_sau_phau_thuat.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "N7_03_Cham_soc_lau_dai.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-TDPT-05",
+      "sources": [
+        {
+          "document": "N7_02_Theo_doi_sau_phau_thuat.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "N7_03_Cham_soc_lau_dai.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-TDPT-06",
+      "sources": [
+        {
+          "document": "N7_02_Theo_doi_sau_phau_thuat.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "N7_03_Cham_soc_lau_dai.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-TDPT-07",
+      "sources": [
+        {
+          "document": "N7_02_Theo_doi_sau_phau_thuat.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "N7_03_Cham_soc_lau_dai.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-TTD-01",
+      "sources": [
+        {
+          "document": "N8_01_Tap_the_duc_sau_benh_tim.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "N8_02_Di_bo_dung_cach.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "N8_03_Theo_doi_nhip_tim_khi_tap.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-TTD-02",
+      "sources": [
+        {
+          "document": "N8_01_Tap_the_duc_sau_benh_tim.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "N8_02_Di_bo_dung_cach.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "N8_03_Theo_doi_nhip_tim_khi_tap.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-TTD-03",
+      "sources": [
+        {
+          "document": "N8_01_Tap_the_duc_sau_benh_tim.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "N8_02_Di_bo_dung_cach.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "N8_03_Theo_doi_nhip_tim_khi_tap.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-TTD-04",
+      "sources": [
+        {
+          "document": "N8_01_Tap_the_duc_sau_benh_tim.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "N8_02_Di_bo_dung_cach.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "N8_03_Theo_doi_nhip_tim_khi_tap.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-TTD-05",
+      "sources": [
+        {
+          "document": "N8_01_Tap_the_duc_sau_benh_tim.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "N8_02_Di_bo_dung_cach.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "N8_03_Theo_doi_nhip_tim_khi_tap.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-TTD-06",
+      "sources": [
+        {
+          "document": "N8_01_Tap_the_duc_sau_benh_tim.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "N8_02_Di_bo_dung_cach.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "N8_03_Theo_doi_nhip_tim_khi_tap.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-TTD-07",
+      "sources": [
+        {
+          "document": "N8_01_Tap_the_duc_sau_benh_tim.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "N8_02_Di_bo_dung_cach.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "N8_03_Theo_doi_nhip_tim_khi_tap.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-TTD-08",
+      "sources": [
+        {
+          "document": "N8_01_Tap_the_duc_sau_benh_tim.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "N8_02_Di_bo_dung_cach.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "N8_03_Theo_doi_nhip_tim_khi_tap.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-CDA-01",
+      "sources": [
+        {
+          "document": "N9_01_An_it_muoi.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "N9_02_Giam_mo_dong_vat.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "N9_03_Tang_rau_xanh.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "N9_04_Kiem_soat_can_nang.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "N9_05_Thuc_pham_tot_cho_tim.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-CDA-02",
+      "sources": [
+        {
+          "document": "N9_01_An_it_muoi.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "N9_02_Giam_mo_dong_vat.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "N9_03_Tang_rau_xanh.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "N9_04_Kiem_soat_can_nang.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "N9_05_Thuc_pham_tot_cho_tim.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-CDA-03",
+      "sources": [
+        {
+          "document": "N9_01_An_it_muoi.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "N9_02_Giam_mo_dong_vat.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "N9_03_Tang_rau_xanh.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "N9_04_Kiem_soat_can_nang.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "N9_05_Thuc_pham_tot_cho_tim.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-CDA-04",
+      "sources": [
+        {
+          "document": "N9_01_An_it_muoi.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "N9_02_Giam_mo_dong_vat.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "N9_03_Tang_rau_xanh.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "N9_04_Kiem_soat_can_nang.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "N9_05_Thuc_pham_tot_cho_tim.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-CDA-05",
+      "sources": [
+        {
+          "document": "N9_01_An_it_muoi.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "N9_02_Giam_mo_dong_vat.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "N9_03_Tang_rau_xanh.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "N9_04_Kiem_soat_can_nang.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "N9_05_Thuc_pham_tot_cho_tim.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-CDA-06",
+      "sources": [
+        {
+          "document": "N9_01_An_it_muoi.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "N9_02_Giam_mo_dong_vat.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "N9_03_Tang_rau_xanh.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "N9_04_Kiem_soat_can_nang.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "N9_05_Thuc_pham_tot_cho_tim.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-CDA-07",
+      "sources": [
+        {
+          "document": "N9_01_An_it_muoi.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "N9_02_Giam_mo_dong_vat.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "N9_03_Tang_rau_xanh.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "N9_04_Kiem_soat_can_nang.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "N9_05_Thuc_pham_tot_cho_tim.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-CDA-08",
+      "sources": [
+        {
+          "document": "N9_01_An_it_muoi.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "N9_02_Giam_mo_dong_vat.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "N9_03_Tang_rau_xanh.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "N9_04_Kiem_soat_can_nang.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        },
+        {
+          "document": "N9_05_Thuc_pham_tot_cho_tim.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-DQ-01",
+      "sources": [
+        {
+          "document": "N10_01_Nhan_biet_dot_quy.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-DQ-02",
+      "sources": [
+        {
+          "document": "N10_01_Nhan_biet_dot_quy.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-DQ-03",
+      "sources": [
+        {
+          "document": "N10_01_Nhan_biet_dot_quy.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-DQ-04",
+      "sources": [
+        {
+          "document": "N10_01_Nhan_biet_dot_quy.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-DQ-05",
+      "sources": [
+        {
+          "document": "N10_01_Nhan_biet_dot_quy.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-DQ-06",
+      "sources": [
+        {
+          "document": "N10_01_Nhan_biet_dot_quy.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-DQ-07",
+      "sources": [
+        {
+          "document": "N10_01_Nhan_biet_dot_quy.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-CPR-01",
+      "sources": [
+        {
+          "document": "N10_03_CPR_co_ban.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-CPR-02",
+      "sources": [
+        {
+          "document": "N10_03_CPR_co_ban.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-CPR-03",
+      "sources": [
+        {
+          "document": "N10_03_CPR_co_ban.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-CPR-04",
+      "sources": [
+        {
+          "document": "N10_03_CPR_co_ban.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    },
+    {
+      "faq_id": "TT-CPR-05",
+      "sources": [
+        {
+          "document": "N10_03_CPR_co_ban.pdf",
+          "page": 1,
+          "chapter": "Không tìm thấy thông tin trong tài liệu"
+        }
+      ]
+    }
+  ]
+}

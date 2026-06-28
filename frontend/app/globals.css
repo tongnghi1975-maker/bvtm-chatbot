@@ -1,0 +1,93 @@
+@import url('https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --bg-primary:    #ffffff;
+    --bg-secondary:  #f8fafc;
+    --bg-sidebar:    #f1f5f9;
+    --border:        #e2e8f0;
+    --text-primary:  #0f172a;
+    --text-secondary:#64748b;
+    --accent:        #1a56db;
+    --accent-light:  #eff6ff;
+    --glass-bg:      rgba(255,255,255,0.75);
+    --glass-border:  rgba(255,255,255,0.5);
+    --shadow:        0 4px 24px rgba(0,0,0,0.06);
+  }
+
+  .dark {
+    --bg-primary:    #0f172a;
+    --bg-secondary:  #1e293b;
+    --bg-sidebar:    #1e293b;
+    --border:        #334155;
+    --text-primary:  #f1f5f9;
+    --text-secondary:#94a3b8;
+    --accent:        #3b82f6;
+    --accent-light:  #1e3a8a;
+    --glass-bg:      rgba(15,23,42,0.8);
+    --glass-border:  rgba(255,255,255,0.08);
+    --shadow:        0 4px 24px rgba(0,0,0,0.3);
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    font-family: 'Be Vietnam Pro', 'Inter', system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  ::-webkit-scrollbar { width: 6px; }
+  ::-webkit-scrollbar-track { background: transparent; }
+  ::-webkit-scrollbar-thumb {
+    background: var(--border);
+    border-radius: 3px;
+  }
+}
+
+@layer components {
+  .glass {
+    background: var(--glass-bg);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid var(--glass-border);
+  }
+
+  .chat-bubble-user {
+    @apply bg-primary-600 text-white rounded-3xl rounded-br-sm px-4 py-3 max-w-[80%] self-end shadow-md;
+  }
+
+  .chat-bubble-bot {
+    @apply bg-white dark:bg-slate-800 text-slate-800 dark:text-slate-100 rounded-3xl rounded-bl-sm px-4 py-3 max-w-[85%] self-start shadow-sm border border-slate-100 dark:border-slate-700;
+  }
+
+  .input-area {
+    background: var(--glass-bg);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid var(--glass-border);
+  }
+}
+
+/* Markdown styles inside chat bubbles */
+.prose-chat {
+  @apply text-sm leading-relaxed;
+}
+.prose-chat h1, .prose-chat h2, .prose-chat h3 {
+  @apply font-semibold mt-3 mb-1;
+}
+.prose-chat h2 { @apply text-base; }
+.prose-chat h3 { @apply text-sm; }
+.prose-chat ul { @apply list-disc pl-4 mt-1 space-y-0.5; }
+.prose-chat ol { @apply list-decimal pl-4 mt-1 space-y-0.5; }
+.prose-chat li { @apply text-sm; }
+.prose-chat strong { @apply font-semibold; }
+.prose-chat p { @apply mb-2 last:mb-0; }
+.prose-chat code {
+  @apply bg-slate-100 dark:bg-slate-700 px-1 py-0.5 rounded text-xs font-mono;
+}

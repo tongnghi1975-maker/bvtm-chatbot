@@ -1,0 +1,295 @@
+{
+  "version": "1.0",
+  "intents": [
+    {
+      "intent": "tang_huyet_ap",
+      "label": "Tăng huyết áp",
+      "related_faq_ids": [
+        "TT-THA-01",
+        "TT-THA-02",
+        "TT-THA-03",
+        "TT-THA-04",
+        "TT-THA-05",
+        "TT-THA-06",
+        "TT-THA-07",
+        "TT-THA-08",
+        "TT-THA-09",
+        "TT-THA-10",
+        "TT-DASH-01",
+        "TT-DASH-02",
+        "TT-DASH-03",
+        "TT-DASH-04",
+        "TT-DASH-05",
+        "TT-DASH-06",
+        "TT-DASH-07",
+        "TT-DASH-08",
+        "TT-DHA-01",
+        "TT-DHA-02",
+        "TT-DHA-03",
+        "TT-DHA-04",
+        "TT-DHA-05",
+        "TT-DHA-06",
+        "TT-DHA-07"
+      ],
+      "faq_count": 25
+    },
+    {
+      "intent": "suy_tim",
+      "label": "Suy tim",
+      "related_faq_ids": [
+        "TT-ST-01",
+        "TT-ST-02",
+        "TT-ST-03",
+        "TT-ST-04",
+        "TT-ST-05",
+        "TT-ST-06",
+        "TT-ST-07",
+        "TT-ST-08",
+        "TT-ST-09",
+        "TT-ST-10",
+        "TT-ST-11",
+        "TT-ST-12",
+        "TT-ST-13",
+        "TT-ST-14"
+      ],
+      "faq_count": 14
+    },
+    {
+      "intent": "nhoi_mau_co_tim",
+      "label": "Nhồi máu cơ tim",
+      "related_faq_ids": [
+        "TT-TMCT-01",
+        "TT-TMCT-02",
+        "TT-TMCT-03",
+        "TT-TMCT-04",
+        "TT-TMCT-05",
+        "TT-TMCT-06",
+        "TT-TMCT-07",
+        "TT-TMCT-08",
+        "TT-TMCT-09",
+        "TT-TMCT-10",
+        "TT-NMCT-01",
+        "TT-NMCT-02",
+        "TT-NMCT-03",
+        "TT-NMCT-04",
+        "TT-NMCT-05",
+        "TT-NMCT-06",
+        "TT-NMCT-07",
+        "TT-NMCT-08",
+        "TT-NMCT-09"
+      ],
+      "faq_count": 19
+    },
+    {
+      "intent": "dat_stent",
+      "label": "Đặt stent",
+      "related_faq_ids": [
+        "TT-STENT-01",
+        "TT-STENT-02",
+        "TT-STENT-03",
+        "TT-STENT-04",
+        "TT-STENT-05",
+        "TT-STENT-06",
+        "TT-STENT-07",
+        "TT-STENT-08",
+        "TT-STENT-09",
+        "TT-STENT-10"
+      ],
+      "faq_count": 10
+    },
+    {
+      "intent": "dot_quy",
+      "label": "Đột quỵ",
+      "related_faq_ids": [
+        "TT-DQ-01",
+        "TT-DQ-02",
+        "TT-DQ-03",
+        "TT-DQ-04",
+        "TT-DQ-05",
+        "TT-DQ-06",
+        "TT-DQ-07"
+      ],
+      "faq_count": 7
+    },
+    {
+      "intent": "van_tim",
+      "label": "Van tim",
+      "related_faq_ids": [
+        "TT-HEV-01",
+        "TT-HEV-02",
+        "TT-HEV-03",
+        "TT-HEV-04",
+        "TT-HEV-05",
+        "TT-HOV-01",
+        "TT-HOV-02",
+        "TT-HOV-03",
+        "TT-HOV-04",
+        "TT-HOV-05",
+        "TT-STV-01",
+        "TT-STV-02",
+        "TT-STV-03",
+        "TT-STV-04",
+        "TT-STV-05"
+      ],
+      "faq_count": 15
+    },
+    {
+      "intent": "chuc_doan_chung",
+      "label": "Rối loạn nhịp tim",
+      "related_faq_ids": [
+        "TT-NTT-01",
+        "TT-NTT-02",
+        "TT-NTT-03",
+        "TT-NTT-04",
+        "TT-NTT-05",
+        "TT-RN-01",
+        "TT-RN-02",
+        "TT-RN-03",
+        "TT-RN-04",
+        "TT-RN-05",
+        "TT-MTN-01",
+        "TT-MTN-02",
+        "TT-MTN-03",
+        "TT-MTN-04",
+        "TT-MTN-05",
+        "TT-KKT-01",
+        "TT-KKT-02",
+        "TT-KKT-03",
+        "TT-KKT-04",
+        "TT-KKT-05"
+      ],
+      "faq_count": 20
+    },
+    {
+      "intent": "tim_bam_sinh",
+      "label": "Tim bẩm sinh & phẫu thuật tim",
+      "related_faq_ids": [
+        "TT-TBS-01",
+        "TT-TBS-02",
+        "TT-TBS-03",
+        "TT-TBS-04",
+        "TT-TDPT-01",
+        "TT-TDPT-02",
+        "TT-TDPT-03",
+        "TT-TDPT-04",
+        "TT-TDPT-05",
+        "TT-TDPT-06",
+        "TT-TDPT-07"
+      ],
+      "faq_count": 11
+    },
+    {
+      "intent": "che_do_an",
+      "label": "Chế độ ăn cho tim mạch",
+      "related_faq_ids": [
+        "TT-DASH-01",
+        "TT-DASH-02",
+        "TT-DASH-03",
+        "TT-DASH-04",
+        "TT-DASH-05",
+        "TT-DASH-06",
+        "TT-DASH-07",
+        "TT-DASH-08",
+        "TT-CDA-01",
+        "TT-CDA-02",
+        "TT-CDA-03",
+        "TT-CDA-04",
+        "TT-CDA-05",
+        "TT-CDA-06",
+        "TT-CDA-07",
+        "TT-CDA-08"
+      ],
+      "faq_count": 16
+    },
+    {
+      "intent": "theo_doi_tai_nha",
+      "label": "Theo dõi tại nhà",
+      "related_faq_ids": [
+        "TT-DHA-01",
+        "TT-DHA-02",
+        "TT-DHA-03",
+        "TT-DHA-04",
+        "TT-DHA-05",
+        "TT-DHA-06",
+        "TT-DHA-07"
+      ],
+      "faq_count": 7
+    },
+    {
+      "intent": "tap_luyen",
+      "label": "Tập luyện thể dục",
+      "related_faq_ids": [
+        "TT-TTD-01",
+        "TT-TTD-02",
+        "TT-TTD-03",
+        "TT-TTD-04",
+        "TT-TTD-05",
+        "TT-TTD-06",
+        "TT-TTD-07",
+        "TT-TTD-08"
+      ],
+      "faq_count": 8
+    },
+    {
+      "intent": "cap_cuu_tim_mach",
+      "label": "Cấp cứu liên quan tim mạch (CPR, đột quỵ)",
+      "related_faq_ids": [
+        "TT-DQ-01",
+        "TT-DQ-02",
+        "TT-DQ-03",
+        "TT-DQ-04",
+        "TT-DQ-05",
+        "TT-DQ-06",
+        "TT-DQ-07",
+        "TT-CPR-01",
+        "TT-CPR-02",
+        "TT-CPR-03",
+        "TT-CPR-04",
+        "TT-CPR-05"
+      ],
+      "faq_count": 12
+    },
+    {
+      "intent": "kham_benh",
+      "label": "Khám bệnh",
+      "related_faq_ids": [],
+      "faq_count": 0,
+      "note": "Không tìm thấy thông tin trong tài liệu này - thuộc module 'Hướng dẫn khám bệnh' đã xây riêng trước đó."
+    },
+    {
+      "intent": "cap_cuu",
+      "label": "Cấp cứu (quy trình bệnh viện)",
+      "related_faq_ids": [],
+      "faq_count": 0,
+      "note": "Không tìm thấy thông tin trong tài liệu này - thuộc module 'Hướng dẫn khám bệnh' đã xây riêng trước đó."
+    },
+    {
+      "intent": "bhyt",
+      "label": "BHYT",
+      "related_faq_ids": [],
+      "faq_count": 0,
+      "note": "Không tìm thấy thông tin trong tài liệu này - thuộc module 'BHYT' đã xây riêng trước đó."
+    },
+    {
+      "intent": "vneid",
+      "label": "VNeID",
+      "related_faq_ids": [],
+      "faq_count": 0,
+      "note": "Không tìm thấy thông tin trong tài liệu này - thuộc module 'Sổ sức khỏe điện tử' đã xây riêng trước đó."
+    },
+    {
+      "intent": "thuoc",
+      "label": "Thuốc",
+      "related_faq_ids": [],
+      "faq_count": 0,
+      "note": "Không tìm thấy thông tin trong tài liệu này - bộ tài liệu không có tên thuốc/liều dùng cụ thể (đúng theo quy tắc không kê đơn thuốc)."
+    },
+    {
+      "intent": "tai_kham",
+      "label": "Tái khám",
+      "related_faq_ids": [],
+      "faq_count": 0,
+      "note": "Không tìm thấy thông tin trong tài liệu này - thuộc module 'Hướng dẫn khám bệnh' đã xây riêng trước đó (lịch hẹn, tái khám)."
+    }
+  ]
+}
